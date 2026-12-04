@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-03T16:25:36.250287+00:00",
- "generated_et": "2026-12-03 11:25 ET",
- "session": "RTH",
- "is_dark": false,
+ "generated": "2026-12-04T08:59:46.776129+00:00",
+ "generated_et": "2026-12-04 03:59 ET",
+ "session": "NIGHT",
+ "is_dark": true,
  "scores_live": false,
  "next_reopen_et": "2026-12-04 09:30 ET",
- "hours_to_reopen": 22.07,
+ "hours_to_reopen": 5.5,
  "band_pct": 10.0,
  "last_void_window": [
   "2026-09-04",
@@ -105,402 +105,6 @@
  },
  "spark_series": {
   "RNVDA": [
-   [
-    1795928400,
-    149.19
-   ],
-   [
-    1795929300,
-    149.47
-   ],
-   [
-    1795930200,
-    149.09
-   ],
-   [
-    1795931100,
-    149.38
-   ],
-   [
-    1795932000,
-    150.29
-   ],
-   [
-    1795932900,
-    149.91
-   ],
-   [
-    1795933800,
-    149.83
-   ],
-   [
-    1795934700,
-    150.29
-   ],
-   [
-    1795935600,
-    149.91
-   ],
-   [
-    1795936500,
-    150.05
-   ],
-   [
-    1795937400,
-    150.23
-   ],
-   [
-    1795938300,
-    150.27
-   ],
-   [
-    1795939200,
-    149.89
-   ],
-   [
-    1795940100,
-    149.69
-   ],
-   [
-    1795941000,
-    149.1
-   ],
-   [
-    1795941900,
-    148.91
-   ],
-   [
-    1795942800,
-    148.96
-   ],
-   [
-    1795943700,
-    148.86
-   ],
-   [
-    1795944600,
-    148.78
-   ],
-   [
-    1795945500,
-    148.58
-   ],
-   [
-    1795946400,
-    148.73
-   ],
-   [
-    1795947300,
-    148.71
-   ],
-   [
-    1795948200,
-    148.52
-   ],
-   [
-    1795949100,
-    149.16
-   ],
-   [
-    1795950000,
-    149.22
-   ],
-   [
-    1795950900,
-    148.95
-   ],
-   [
-    1795951800,
-    149.1
-   ],
-   [
-    1795952700,
-    149.78
-   ],
-   [
-    1795953600,
-    149.99
-   ],
-   [
-    1795954200,
-    150.33
-   ],
-   [
-    1795954500,
-    150.36
-   ],
-   [
-    1795955400,
-    149.93
-   ],
-   [
-    1795956300,
-    150.64
-   ],
-   [
-    1795957200,
-    150.74
-   ],
-   [
-    1795958100,
-    150.36
-   ],
-   [
-    1795959000,
-    151.69
-   ],
-   [
-    1795959900,
-    151.52
-   ],
-   [
-    1795960800,
-    151.4
-   ],
-   [
-    1795961700,
-    151.24
-   ],
-   [
-    1795962600,
-    151.01
-   ],
-   [
-    1795963500,
-    151.66
-   ],
-   [
-    1795964400,
-    151.43
-   ],
-   [
-    1795965300,
-    151.41
-   ],
-   [
-    1795966200,
-    151.51
-   ],
-   [
-    1795967100,
-    151.12
-   ],
-   [
-    1795968000,
-    151.28
-   ],
-   [
-    1795968900,
-    151.48
-   ],
-   [
-    1795969800,
-    151.54
-   ],
-   [
-    1795970700,
-    151.57
-   ],
-   [
-    1795971600,
-    151.62
-   ],
-   [
-    1795972500,
-    151.44
-   ],
-   [
-    1795973400,
-    151.4
-   ],
-   [
-    1795974300,
-    151.75
-   ],
-   [
-    1795975200,
-    151.72
-   ],
-   [
-    1795976100,
-    151.56
-   ],
-   [
-    1795977000,
-    152.07
-   ],
-   [
-    1795977900,
-    152.01
-   ],
-   [
-    1795978800,
-    151.91
-   ],
-   [
-    1795979700,
-    152.08
-   ],
-   [
-    1795980600,
-    152.29
-   ],
-   [
-    1795981500,
-    152.27
-   ],
-   [
-    1795982400,
-    152.26
-   ],
-   [
-    1795983300,
-    152.33
-   ],
-   [
-    1795984200,
-    151.99
-   ],
-   [
-    1795984800,
-    151.81
-   ],
-   [
-    1795985100,
-    151.81
-   ],
-   [
-    1795986000,
-    151.17
-   ],
-   [
-    1795986900,
-    150.6
-   ],
-   [
-    1795987800,
-    150.27
-   ],
-   [
-    1795988700,
-    149.87
-   ],
-   [
-    1795989600,
-    150.32
-   ],
-   [
-    1795990500,
-    149.68
-   ],
-   [
-    1795991400,
-    149.38
-   ],
-   [
-    1795992300,
-    149.42
-   ],
-   [
-    1795993200,
-    150.04
-   ],
-   [
-    1795994100,
-    149.81
-   ],
-   [
-    1795995000,
-    150.8
-   ],
-   [
-    1795995900,
-    151.24
-   ],
-   [
-    1795996800,
-    150.96
-   ],
-   [
-    1795997700,
-    151.14
-   ],
-   [
-    1795998600,
-    151.32
-   ],
-   [
-    1795999500,
-    151.46
-   ],
-   [
-    1796000400,
-    151.38
-   ],
-   [
-    1796001300,
-    151.8
-   ],
-   [
-    1796002200,
-    150.84
-   ],
-   [
-    1796003100,
-    149.65
-   ],
-   [
-    1796004000,
-    149.41
-   ],
-   [
-    1796004600,
-    148.81
-   ],
-   [
-    1796004900,
-    148.85
-   ],
-   [
-    1796005800,
-    149.08
-   ],
-   [
-    1796006700,
-    149.44
-   ],
-   [
-    1796007600,
-    149.8
-   ],
-   [
-    1796008500,
-    150.31
-   ],
-   [
-    1796009400,
-    150.1
-   ],
-   [
-    1796010300,
-    150.49
-   ],
-   [
-    1796011200,
-    150.32
-   ],
-   [
-    1796012100,
-    150.39
-   ],
-   [
-    1796013000,
-    150.2
-   ],
-   [
-    1796013900,
-    150.38
-   ],
    [
     1796014800,
     150.76
@@ -956,405 +560,13 @@
    [
     1796174100,
     156.45
+   ],
+   [
+    1796374500,
+    143.18
    ]
   ],
   "RAAPL": [
-   [
-    1795928400,
-    358.67
-   ],
-   [
-    1795929300,
-    358.67
-   ],
-   [
-    1795930200,
-    358.67
-   ],
-   [
-    1795931100,
-    358.67
-   ],
-   [
-    1795932000,
-    358.67
-   ],
-   [
-    1795932900,
-    358.67
-   ],
-   [
-    1795933800,
-    358.67
-   ],
-   [
-    1795934700,
-    358.67
-   ],
-   [
-    1795935600,
-    358.67
-   ],
-   [
-    1795936500,
-    358.67
-   ],
-   [
-    1795937400,
-    358.67
-   ],
-   [
-    1795938300,
-    358.67
-   ],
-   [
-    1795939200,
-    358.67
-   ],
-   [
-    1795940100,
-    358.67
-   ],
-   [
-    1795941000,
-    358.38
-   ],
-   [
-    1795941900,
-    358.37
-   ],
-   [
-    1795942800,
-    358.37
-   ],
-   [
-    1795943700,
-    358.46
-   ],
-   [
-    1795944600,
-    358.54
-   ],
-   [
-    1795945500,
-    358.54
-   ],
-   [
-    1795946400,
-    358.54
-   ],
-   [
-    1795947300,
-    358.54
-   ],
-   [
-    1795948200,
-    358.31
-   ],
-   [
-    1795949100,
-    358.39
-   ],
-   [
-    1795950000,
-    358.51
-   ],
-   [
-    1795950900,
-    358.34
-   ],
-   [
-    1795951800,
-    358.34
-   ],
-   [
-    1795952700,
-    358.53
-   ],
-   [
-    1795953600,
-    358.53
-   ],
-   [
-    1795954200,
-    358.6
-   ],
-   [
-    1795954500,
-    358.6
-   ],
-   [
-    1795955400,
-    358.6
-   ],
-   [
-    1795956300,
-    358.6
-   ],
-   [
-    1795957200,
-    358.6
-   ],
-   [
-    1795958100,
-    358.6
-   ],
-   [
-    1795959000,
-    359.78
-   ],
-   [
-    1795959900,
-    359.78
-   ],
-   [
-    1795960800,
-    359.78
-   ],
-   [
-    1795961700,
-    359.78
-   ],
-   [
-    1795962600,
-    359.78
-   ],
-   [
-    1795963500,
-    359.78
-   ],
-   [
-    1795964400,
-    359.78
-   ],
-   [
-    1795965300,
-    359.78
-   ],
-   [
-    1795966200,
-    359.35
-   ],
-   [
-    1795967100,
-    359.35
-   ],
-   [
-    1795968000,
-    359.78
-   ],
-   [
-    1795968900,
-    359.46
-   ],
-   [
-    1795969800,
-    359.78
-   ],
-   [
-    1795970700,
-    359.78
-   ],
-   [
-    1795971600,
-    359.78
-   ],
-   [
-    1795972500,
-    359.78
-   ],
-   [
-    1795973400,
-    359.78
-   ],
-   [
-    1795974300,
-    359.78
-   ],
-   [
-    1795975200,
-    359.78
-   ],
-   [
-    1795976100,
-    359.78
-   ],
-   [
-    1795977000,
-    359.78
-   ],
-   [
-    1795977900,
-    359.77
-   ],
-   [
-    1795978800,
-    359.77
-   ],
-   [
-    1795979700,
-    359.77
-   ],
-   [
-    1795980600,
-    359.77
-   ],
-   [
-    1795981500,
-    359.77
-   ],
-   [
-    1795982400,
-    359.77
-   ],
-   [
-    1795983300,
-    359.77
-   ],
-   [
-    1795984200,
-    359.32
-   ],
-   [
-    1795984800,
-    359.12
-   ],
-   [
-    1795985100,
-    359.12
-   ],
-   [
-    1795986000,
-    359.12
-   ],
-   [
-    1795986900,
-    359.07
-   ],
-   [
-    1795987800,
-    358.86
-   ],
-   [
-    1795988700,
-    358.43
-   ],
-   [
-    1795989600,
-    358.64
-   ],
-   [
-    1795990500,
-    358.4
-   ],
-   [
-    1795991400,
-    358.4
-   ],
-   [
-    1795992300,
-    358.4
-   ],
-   [
-    1795993200,
-    358.23
-   ],
-   [
-    1795994100,
-    358.4
-   ],
-   [
-    1795995000,
-    358.54
-   ],
-   [
-    1795995900,
-    358.54
-   ],
-   [
-    1795996800,
-    359.65
-   ],
-   [
-    1795997700,
-    359.65
-   ],
-   [
-    1795998600,
-    359.65
-   ],
-   [
-    1795999500,
-    359.65
-   ],
-   [
-    1796000400,
-    359.18
-   ],
-   [
-    1796001300,
-    359.1
-   ],
-   [
-    1796002200,
-    359.27
-   ],
-   [
-    1796003100,
-    359.64
-   ],
-   [
-    1796004000,
-    360.0
-   ],
-   [
-    1796004600,
-    359.79
-   ],
-   [
-    1796004900,
-    359.8
-   ],
-   [
-    1796005800,
-    359.45
-   ],
-   [
-    1796006700,
-    359.52
-   ],
-   [
-    1796007600,
-    359.3
-   ],
-   [
-    1796008500,
-    359.42
-   ],
-   [
-    1796009400,
-    359.32
-   ],
-   [
-    1796010300,
-    359.55
-   ],
-   [
-    1796011200,
-    359.17
-   ],
-   [
-    1796012100,
-    359.38
-   ],
-   [
-    1796013000,
-    359.18
-   ],
-   [
-    1796013900,
-    359.18
-   ],
    [
     1796014800,
     359.19
@@ -1810,405 +1022,13 @@
    [
     1796174100,
     351.27
+   ],
+   [
+    1796374500,
+    346.93
    ]
   ],
   "RTSLA": [
-   [
-    1795928400,
-    399.41
-   ],
-   [
-    1795929300,
-    399.41
-   ],
-   [
-    1795930200,
-    399.49
-   ],
-   [
-    1795931100,
-    399.5
-   ],
-   [
-    1795932000,
-    400.0
-   ],
-   [
-    1795932900,
-    400.49
-   ],
-   [
-    1795933800,
-    400.49
-   ],
-   [
-    1795934700,
-    400.49
-   ],
-   [
-    1795935600,
-    400.49
-   ],
-   [
-    1795936500,
-    400.49
-   ],
-   [
-    1795937400,
-    400.43
-   ],
-   [
-    1795938300,
-    400.43
-   ],
-   [
-    1795939200,
-    400.08
-   ],
-   [
-    1795940100,
-    400.01
-   ],
-   [
-    1795941000,
-    399.15
-   ],
-   [
-    1795941900,
-    399.48
-   ],
-   [
-    1795942800,
-    399.08
-   ],
-   [
-    1795943700,
-    399.15
-   ],
-   [
-    1795944600,
-    398.71
-   ],
-   [
-    1795945500,
-    398.71
-   ],
-   [
-    1795946400,
-    398.56
-   ],
-   [
-    1795947300,
-    398.22
-   ],
-   [
-    1795948200,
-    397.98
-   ],
-   [
-    1795949100,
-    397.94
-   ],
-   [
-    1795950000,
-    397.94
-   ],
-   [
-    1795950900,
-    397.94
-   ],
-   [
-    1795951800,
-    397.86
-   ],
-   [
-    1795952700,
-    398.7
-   ],
-   [
-    1795953600,
-    398.94
-   ],
-   [
-    1795954200,
-    398.97
-   ],
-   [
-    1795954500,
-    399.09
-   ],
-   [
-    1795955400,
-    399.09
-   ],
-   [
-    1795956300,
-    399.23
-   ],
-   [
-    1795957200,
-    399.7
-   ],
-   [
-    1795958100,
-    399.3
-   ],
-   [
-    1795959000,
-    400.93
-   ],
-   [
-    1795959900,
-    401.24
-   ],
-   [
-    1795960800,
-    401.22
-   ],
-   [
-    1795961700,
-    401.57
-   ],
-   [
-    1795962600,
-    401.45
-   ],
-   [
-    1795963500,
-    401.74
-   ],
-   [
-    1795964400,
-    402.34
-   ],
-   [
-    1795965300,
-    402.17
-   ],
-   [
-    1795966200,
-    402.01
-   ],
-   [
-    1795967100,
-    402.01
-   ],
-   [
-    1795968000,
-    402.01
-   ],
-   [
-    1795968900,
-    402.29
-   ],
-   [
-    1795969800,
-    402.43
-   ],
-   [
-    1795970700,
-    402.43
-   ],
-   [
-    1795971600,
-    402.43
-   ],
-   [
-    1795972500,
-    402.43
-   ],
-   [
-    1795973400,
-    402.43
-   ],
-   [
-    1795974300,
-    402.43
-   ],
-   [
-    1795975200,
-    402.43
-   ],
-   [
-    1795976100,
-    401.96
-   ],
-   [
-    1795977000,
-    402.08
-   ],
-   [
-    1795977900,
-    401.89
-   ],
-   [
-    1795978800,
-    402.14
-   ],
-   [
-    1795979700,
-    402.18
-   ],
-   [
-    1795980600,
-    402.34
-   ],
-   [
-    1795981500,
-    402.34
-   ],
-   [
-    1795982400,
-    402.48
-   ],
-   [
-    1795983300,
-    402.54
-   ],
-   [
-    1795984200,
-    402.38
-   ],
-   [
-    1795984800,
-    402.36
-   ],
-   [
-    1795985100,
-    402.36
-   ],
-   [
-    1795986000,
-    401.85
-   ],
-   [
-    1795986900,
-    401.85
-   ],
-   [
-    1795987800,
-    401.68
-   ],
-   [
-    1795988700,
-    401.37
-   ],
-   [
-    1795989600,
-    401.7
-   ],
-   [
-    1795990500,
-    401.51
-   ],
-   [
-    1795991400,
-    401.3
-   ],
-   [
-    1795992300,
-    400.81
-   ],
-   [
-    1795993200,
-    400.83
-   ],
-   [
-    1795994100,
-    400.61
-   ],
-   [
-    1795995000,
-    402.12
-   ],
-   [
-    1795995900,
-    403.1
-   ],
-   [
-    1795996800,
-    403.68
-   ],
-   [
-    1795997700,
-    403.63
-   ],
-   [
-    1795998600,
-    404.13
-   ],
-   [
-    1795999500,
-    403.97
-   ],
-   [
-    1796000400,
-    404.94
-   ],
-   [
-    1796001300,
-    405.73
-   ],
-   [
-    1796002200,
-    404.69
-   ],
-   [
-    1796003100,
-    403.8
-   ],
-   [
-    1796004000,
-    404.16
-   ],
-   [
-    1796004600,
-    403.68
-   ],
-   [
-    1796004900,
-    404.08
-   ],
-   [
-    1796005800,
-    404.2
-   ],
-   [
-    1796006700,
-    404.45
-   ],
-   [
-    1796007600,
-    405.38
-   ],
-   [
-    1796008500,
-    406.15
-   ],
-   [
-    1796009400,
-    405.78
-   ],
-   [
-    1796010300,
-    405.59
-   ],
-   [
-    1796011200,
-    406.39
-   ],
-   [
-    1796012100,
-    407.32
-   ],
-   [
-    1796013000,
-    407.38
-   ],
-   [
-    1796013900,
-    407.95
-   ],
    [
     1796014800,
     408.4
@@ -2664,6 +1484,10 @@
    [
     1796174100,
     421.9
+   ],
+   [
+    1796374500,
+    413.2
    ]
   ]
  },
@@ -2851,15 +1675,15 @@
    "symbol": "RBE",
    "pair": "RBEUSDT",
    "name": "BE",
-   "last": 224.0,
-   "bid": 223.6,
-   "ask": 224.0,
+   "last": 209.7,
+   "bid": 209.65,
+   "ask": 210.42,
    "spread_pct": null,
    "reference_close": 227.22,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -2872,9 +1696,9 @@
    "band_max_buy": 249.942,
    "band_max_sell": 204.498,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 5.532,
     "score": 99,
@@ -2887,15 +1711,15 @@
    "symbol": "RCRCL",
    "pair": "RCRCLUSDT",
    "name": "Circle",
-   "last": 49.06,
-   "bid": 49.06,
-   "ask": 49.16,
+   "last": 44.47,
+   "bid": 44.43,
+   "ask": 44.58,
    "spread_pct": null,
    "reference_close": 49.52,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -2908,9 +1732,9 @@
    "band_max_buy": 54.472,
    "band_max_sell": 44.568,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 2.391,
     "score": 96,
@@ -2923,15 +1747,15 @@
    "symbol": "RHOOD",
    "pair": "RHOODUSDT",
    "name": "Robinhood",
-   "last": 73.33,
-   "bid": 73.2,
-   "ask": 73.36,
+   "last": 70.84,
+   "bid": 70.83,
+   "ask": 71.04,
    "spread_pct": null,
    "reference_close": 73.83,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -2944,9 +1768,9 @@
    "band_max_buy": 81.213,
    "band_max_sell": 66.447,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 2.981,
     "score": 96,
@@ -2959,15 +1783,15 @@
    "symbol": "RIONQ",
    "pair": "RIONQUSDT",
    "name": "IONQ",
-   "last": 27.61,
-   "bid": 27.63,
-   "ask": 27.65,
+   "last": 32.06,
+   "bid": 32.08,
+   "ask": 32.19,
    "spread_pct": null,
    "reference_close": 27.89,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -2980,9 +1804,9 @@
    "band_max_buy": 30.679,
    "band_max_sell": 25.101,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 1.888,
     "score": 96,
@@ -2995,15 +1819,15 @@
    "symbol": "RSOXX",
    "pair": "RSOXXUSDT",
    "name": "SOXX",
-   "last": 143.22,
-   "bid": 143.15,
-   "ask": 143.35,
+   "last": 139.89,
+   "bid": 139.7,
+   "ask": 140.01,
    "spread_pct": null,
    "reference_close": 144.86,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3016,9 +1840,9 @@
    "band_max_buy": 159.346,
    "band_max_sell": 130.374,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 1.585,
     "score": 95,
@@ -3031,15 +1855,15 @@
    "symbol": "RPLTR",
    "pair": "RPLTRUSDT",
    "name": "Palantir",
-   "last": 181.25,
-   "bid": 180.9,
-   "ask": 181.3,
+   "last": 177.12,
+   "bid": 177.08,
+   "ask": 177.48,
    "spread_pct": null,
    "reference_close": 180.55,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3052,9 +1876,9 @@
    "band_max_buy": 198.605,
    "band_max_sell": 162.495,
    "class": "large-cap",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.746,
     "score": 93,
@@ -3067,15 +1891,15 @@
    "symbol": "RSNDK",
    "pair": "RSNDKUSDT",
    "name": "SanDisk",
-   "last": 91.73,
-   "bid": 91.64,
-   "ask": 91.69,
+   "last": 94.89,
+   "bid": 94.89,
+   "ask": 94.99,
    "spread_pct": null,
    "reference_close": 93.87,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3088,9 +1912,9 @@
    "band_max_buy": 103.257,
    "band_max_sell": 84.483,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 2.168,
     "score": 92,
@@ -3103,15 +1927,15 @@
    "symbol": "RORCL",
    "pair": "RORCLUSDT",
    "name": "Oracle",
-   "last": 108.42,
-   "bid": 108.3,
-   "ask": 108.57,
+   "last": 101.98,
+   "bid": 101.89,
+   "ask": 102.01,
    "spread_pct": null,
    "reference_close": 109.23,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3124,9 +1948,9 @@
    "band_max_buy": 120.153,
    "band_max_sell": 98.307,
    "class": "large-cap",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 1.335,
     "score": 92,
@@ -3139,15 +1963,15 @@
    "symbol": "RKO",
    "pair": "RKOUSDT",
    "name": "KO",
-   "last": 94.19,
-   "bid": 94.16,
-   "ask": 94.29,
+   "last": 95.67,
+   "bid": 95.64,
+   "ask": 95.71,
    "spread_pct": null,
    "reference_close": 93.98,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3160,9 +1984,9 @@
    "band_max_buy": 103.378,
    "band_max_sell": 84.582,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.579,
     "score": 91,
@@ -3175,15 +1999,15 @@
    "symbol": "RAVGO",
    "pair": "RAVGOUSDT",
    "name": "Broadcom",
-   "last": 339.41,
-   "bid": 339.19,
-   "ask": 339.88,
+   "last": 330.39,
+   "bid": 329.8,
+   "ask": 330.99,
    "spread_pct": null,
    "reference_close": 341.86,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3196,9 +2020,9 @@
    "band_max_buy": 376.046,
    "band_max_sell": 307.674,
    "class": "large-cap",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.714,
     "score": 89,
@@ -3211,15 +2035,15 @@
    "symbol": "RSPCX",
    "pair": "RSPCXUSDT",
    "name": "SPCX",
-   "last": 136.33,
-   "bid": 136.26,
-   "ask": 136.43,
+   "last": 134.74,
+   "bid": 134.67,
+   "ask": 134.73,
    "spread_pct": null,
    "reference_close": 137.5,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3232,9 +2056,9 @@
    "band_max_buy": 151.25,
    "band_max_sell": 123.75,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 2.034,
     "score": 87,
@@ -3247,15 +2071,15 @@
    "symbol": "RVOO",
    "pair": "RVOOUSDT",
    "name": "VOO",
-   "last": 678.82,
-   "bid": 678.92,
-   "ask": 679.2,
+   "last": 673.01,
+   "bid": 672.55,
+   "ask": 672.72,
    "spread_pct": null,
    "reference_close": 679.33,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3268,9 +2092,9 @@
    "band_max_buy": 747.263,
    "band_max_sell": 611.397,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.398,
     "score": 85,
@@ -3283,15 +2107,15 @@
    "symbol": "RSTRC",
    "pair": "RSTRCUSDT",
    "name": "STRC",
-   "last": 98.99,
-   "bid": 98.55,
-   "ask": 99.03,
+   "last": 93.26,
+   "bid": 93.36,
+   "ask": 94.15,
    "spread_pct": null,
    "reference_close": 98.71,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3304,9 +2128,9 @@
    "band_max_buy": 108.581,
    "band_max_sell": 88.839,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.467,
     "score": 82,
@@ -3319,15 +2143,15 @@
    "symbol": "RMETA",
    "pair": "RMETAUSDT",
    "name": "Meta",
-   "last": 646.52,
-   "bid": 645.79,
-   "ask": 646.85,
+   "last": 617.47,
+   "bid": 617.0,
+   "ask": 618.8,
    "spread_pct": null,
    "reference_close": 647.97,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3340,9 +2164,9 @@
    "band_max_buy": 712.767,
    "band_max_sell": 583.173,
    "class": "large-cap",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.585,
     "score": 81,
@@ -3355,15 +2179,15 @@
    "symbol": "RMARA",
    "pair": "RMARAUSDT",
    "name": "MARA",
-   "last": 6.14,
-   "bid": 6.13,
-   "ask": 6.15,
+   "last": 5.53,
+   "bid": 5.52,
+   "ask": 5.53,
    "spread_pct": null,
    "reference_close": 6.17,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3376,9 +2200,9 @@
    "band_max_buy": 6.787,
    "band_max_sell": 5.553,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.653,
     "score": 80,
@@ -3391,15 +2215,15 @@
    "symbol": "RCRWV",
    "pair": "RCRWVUSDT",
    "name": "CRWV",
-   "last": 50.37,
-   "bid": 50.36,
+   "last": 50.39,
+   "bid": 50.34,
    "ask": 50.48,
    "spread_pct": null,
    "reference_close": 51.03,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3412,9 +2236,9 @@
    "band_max_buy": 56.133,
    "band_max_sell": 45.927,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.627,
     "score": 77,
@@ -3435,7 +2259,7 @@
    "reference_close_at": "2026-09-11 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3449,7 +2273,7 @@
    "band_max_sell": 1707.633,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 1949.7,
+   "capture_age_h": 1966.2,
    "stale": true,
    "last_void": {
     "drift": 0.46,
@@ -3463,15 +2287,15 @@
    "symbol": "RSLV",
    "pair": "RSLVUSDT",
    "name": "SLV",
-   "last": 38.4,
-   "bid": 38.4,
-   "ask": 38.44,
+   "last": 39.13,
+   "bid": 39.09,
+   "ask": 39.13,
    "spread_pct": null,
    "reference_close": 39.02,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3484,9 +2308,9 @@
    "band_max_buy": 42.922,
    "band_max_sell": 35.118,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -1.003,
     "score": 75,
@@ -3507,7 +2331,7 @@
    "reference_close_at": "2026-09-11 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3521,7 +2345,7 @@
    "band_max_sell": 53.109,
    "class": "leveraged",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 1949.7,
+   "capture_age_h": 1966.2,
    "stale": true,
    "last_void": {
     "drift": 1.006,
@@ -3535,15 +2359,15 @@
    "symbol": "RINTC",
    "pair": "RINTCUSDT",
    "name": "Intel",
-   "last": 61.64,
-   "bid": 61.56,
-   "ask": 61.65,
+   "last": 59.5,
+   "bid": 59.44,
+   "ask": 59.56,
    "spread_pct": null,
    "reference_close": 62.54,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3556,9 +2380,9 @@
    "band_max_buy": 68.794,
    "band_max_sell": 56.286,
    "class": "large-cap",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 1.232,
     "score": 74,
@@ -3579,7 +2403,7 @@
    "reference_close_at": "2026-09-11 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3593,7 +2417,7 @@
    "band_max_sell": 139.41,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 1949.7,
+   "capture_age_h": 1966.2,
    "stale": true,
    "last_void": {
     "drift": -0.906,
@@ -3615,7 +2439,7 @@
    "reference_close_at": "2026-09-11 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3629,7 +2453,7 @@
    "band_max_sell": 70.029,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 1949.7,
+   "capture_age_h": 1966.2,
    "stale": true,
    "last_void": {
     "drift": 0.407,
@@ -3643,15 +2467,15 @@
    "symbol": "RMSFT",
    "pair": "RMSFTUSDT",
    "name": "Microsoft",
-   "last": 475.46,
-   "bid": 475.35,
-   "ask": 475.59,
+   "last": 458.63,
+   "bid": 458.0,
+   "ask": 459.0,
    "spread_pct": null,
    "reference_close": 475.46,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3664,9 +2488,9 @@
    "band_max_buy": 523.006,
    "band_max_sell": 427.914,
    "class": "large-cap",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.316,
     "score": 64,
@@ -3679,15 +2503,15 @@
    "symbol": "RHIMS",
    "pair": "RHIMSUSDT",
    "name": "HIMS",
-   "last": 15.53,
-   "bid": 15.48,
-   "ask": 15.53,
+   "last": 14.88,
+   "bid": 14.88,
+   "ask": 14.95,
    "spread_pct": null,
    "reference_close": 15.51,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3700,9 +2524,9 @@
    "band_max_buy": 17.061,
    "band_max_sell": 13.959,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.794,
     "score": 64,
@@ -3715,15 +2539,15 @@
    "symbol": "RAEHR",
    "pair": "RAEHRUSDT",
    "name": "AEHR",
-   "last": 53.0,
-   "bid": 52.8,
-   "ask": 53.25,
+   "last": 51.55,
+   "bid": 51.5,
+   "ask": 52.35,
    "spread_pct": null,
    "reference_close": 54.02,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3736,9 +2560,9 @@
    "band_max_buy": 59.422,
    "band_max_sell": 48.618,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 1.076,
     "score": 64,
@@ -3759,7 +2583,7 @@
    "reference_close_at": "2026-09-11 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3773,7 +2597,7 @@
    "band_max_sell": 21.51,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 1949.7,
+   "capture_age_h": 1966.2,
    "stale": true,
    "last_void": {
     "drift": -0.865,
@@ -3787,15 +2611,15 @@
    "symbol": "RADBE",
    "pair": "RADBEUSDT",
    "name": "ADBE",
-   "last": 223.32,
-   "bid": 222.24,
-   "ask": 223.82,
+   "last": 217.43,
+   "bid": 217.22,
+   "ask": 218.15,
    "spread_pct": null,
    "reference_close": 223.14,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3808,9 +2632,9 @@
    "band_max_buy": 245.454,
    "band_max_sell": 200.826,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.206,
     "score": 59,
@@ -3823,15 +2647,15 @@
    "symbol": "RMSTR",
    "pair": "RMSTRUSDT",
    "name": "Strategy",
-   "last": 84.17,
-   "bid": 84.15,
-   "ask": 84.22,
+   "last": 69.15,
+   "bid": 69.15,
+   "ask": 69.24,
    "spread_pct": null,
    "reference_close": 85.39,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3844,9 +2668,9 @@
    "band_max_buy": 93.929,
    "band_max_sell": 76.851,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 1.471,
     "score": 58,
@@ -3859,15 +2683,15 @@
    "symbol": "RAAOI",
    "pair": "RAAOIUSDT",
    "name": "AAOI",
-   "last": 42.37,
-   "bid": 42.26,
-   "ask": 42.54,
+   "last": 40.72,
+   "bid": 40.63,
+   "ask": 40.84,
    "spread_pct": null,
    "reference_close": 43.8,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3880,9 +2704,9 @@
    "band_max_buy": 48.18,
    "band_max_sell": 39.42,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 1.033,
     "score": 52,
@@ -3895,15 +2719,15 @@
    "symbol": "REWY",
    "pair": "REWYUSDT",
    "name": "EWY",
-   "last": 149.64,
-   "bid": 149.55,
-   "ask": 149.71,
+   "last": 145.84,
+   "bid": 145.6,
+   "ask": 146.05,
    "spread_pct": null,
    "reference_close": 149.04,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3916,9 +2740,9 @@
    "band_max_buy": 163.944,
    "band_max_sell": 134.136,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.619,
     "score": 52,
@@ -3931,15 +2755,15 @@
    "symbol": "RNVDA",
    "pair": "RNVDAUSDT",
    "name": "Nvidia",
-   "last": 156.45,
-   "bid": 156.35,
-   "ask": 156.49,
+   "last": 143.18,
+   "bid": 143.16,
+   "ask": 143.2,
    "spread_pct": null,
    "reference_close": 156.67,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3952,9 +2776,9 @@
    "band_max_buy": 172.337,
    "band_max_sell": 141.003,
    "class": "large-cap",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.373,
     "score": 51,
@@ -3967,15 +2791,15 @@
    "symbol": "RSPY",
    "pair": "RSPYUSDT",
    "name": "SPY",
-   "last": 738.56,
-   "bid": 738.54,
-   "ask": 738.6,
+   "last": 731.74,
+   "bid": 731.75,
+   "ask": 731.83,
    "spread_pct": null,
    "reference_close": 739.05,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -3988,9 +2812,9 @@
    "band_max_buy": 812.955,
    "band_max_sell": 665.145,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.122,
     "score": 51,
@@ -4003,15 +2827,15 @@
    "symbol": "RBABA",
    "pair": "RBABAUSDT",
    "name": "Alibaba",
-   "last": 88.42,
-   "bid": 88.35,
-   "ask": 88.64,
+   "last": 85.75,
+   "bid": 85.61,
+   "ask": 85.78,
    "spread_pct": null,
    "reference_close": 88.55,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4024,9 +2848,9 @@
    "band_max_buy": 97.405,
    "band_max_sell": 79.695,
    "class": "large-cap",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.415,
     "score": 51,
@@ -4039,15 +2863,15 @@
    "symbol": "RMRVL",
    "pair": "RMRVLUSDT",
    "name": "Marvell",
-   "last": 145.14,
-   "bid": 145.05,
-   "ask": 145.18,
+   "last": 150.6,
+   "bid": 150.48,
+   "ask": 150.74,
    "spread_pct": null,
    "reference_close": 153.67,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4060,9 +2884,9 @@
    "band_max_buy": 169.037,
    "band_max_sell": 138.303,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.582,
     "score": 49,
@@ -4076,14 +2900,14 @@
    "pair": "RONDSUSDT",
    "name": "ONDS",
    "last": 4.26,
-   "bid": 4.25,
-   "ask": 4.26,
+   "bid": 4.24,
+   "ask": 4.29,
    "spread_pct": null,
    "reference_close": 4.31,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4096,9 +2920,9 @@
    "band_max_buy": 4.741,
    "band_max_sell": 3.879,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.821,
     "score": 49,
@@ -4111,15 +2935,15 @@
    "symbol": "RAXTI",
    "pair": "RAXTIUSDT",
    "name": "AXTI",
-   "last": 39.11,
-   "bid": 39.07,
-   "ask": 39.23,
+   "last": 37.91,
+   "bid": 37.86,
+   "ask": 38.04,
    "spread_pct": null,
    "reference_close": 40.03,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4132,9 +2956,9 @@
    "band_max_buy": 44.033,
    "band_max_sell": 36.027,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.943,
     "score": 48,
@@ -4147,15 +2971,15 @@
    "symbol": "RGLW",
    "pair": "RGLWUSDT",
    "name": "GLW",
-   "last": 116.55,
-   "bid": 116.57,
-   "ask": 116.95,
+   "last": 112.97,
+   "bid": 112.8,
+   "ask": 113.31,
    "spread_pct": null,
    "reference_close": 118.17,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4168,9 +2992,9 @@
    "band_max_buy": 129.987,
    "band_max_sell": 106.353,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.408,
     "score": 47,
@@ -4183,15 +3007,15 @@
    "symbol": "RASTS",
    "pair": "RASTSUSDT",
    "name": "AST SpaceMobile",
-   "last": 29.34,
-   "bid": 29.25,
-   "ask": 29.49,
+   "last": 28.72,
+   "bid": 28.68,
+   "ask": 28.85,
    "spread_pct": null,
    "reference_close": 29.55,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4204,9 +3028,9 @@
    "band_max_buy": 32.505,
    "band_max_sell": 26.595,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.642,
     "score": 46,
@@ -4219,15 +3043,15 @@
    "symbol": "RASML",
    "pair": "RASMLUSDT",
    "name": "ASML",
-   "last": 1322.0,
-   "bid": 1320.0,
-   "ask": 1324.01,
+   "last": 1329.17,
+   "bid": 1326.88,
+   "ask": 1328.63,
    "spread_pct": null,
    "reference_close": 1332.5,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4240,9 +3064,9 @@
    "band_max_buy": 1465.75,
    "band_max_sell": 1199.25,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.19,
     "score": 44,
@@ -4255,15 +3079,15 @@
    "symbol": "RAPP",
    "pair": "RAPPUSDT",
    "name": "APP",
-   "last": 427.85,
-   "bid": 426.52,
-   "ask": 428.0,
+   "last": 388.27,
+   "bid": 388.32,
+   "ask": 390.94,
    "spread_pct": null,
    "reference_close": 427.82,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4276,9 +3100,9 @@
    "band_max_buy": 470.602,
    "band_max_sell": 385.038,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.168,
     "score": 44,
@@ -4291,15 +3115,15 @@
    "symbol": "RCOIN",
    "pair": "RCOINUSDT",
    "name": "Coinbase",
-   "last": 108.16,
-   "bid": 108.01,
-   "ask": 108.32,
+   "last": 95.36,
+   "bid": 95.25,
+   "ask": 95.57,
    "spread_pct": null,
    "reference_close": 109.59,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4312,9 +3136,9 @@
    "band_max_buy": 120.549,
    "band_max_sell": 98.631,
    "class": "large-cap",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.52,
     "score": 43,
@@ -4327,15 +3151,15 @@
    "symbol": "RAAPL",
    "pair": "RAAPLUSDT",
    "name": "Apple",
-   "last": 351.27,
-   "bid": 351.26,
-   "ask": 351.47,
+   "last": 346.93,
+   "bid": 346.81,
+   "ask": 347.0,
    "spread_pct": null,
    "reference_close": 351.19,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4348,9 +3172,9 @@
    "band_max_buy": 386.309,
    "band_max_sell": 316.071,
    "class": "large-cap",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.297,
     "score": 43,
@@ -4363,15 +3187,15 @@
    "symbol": "RIREN",
    "pair": "RIRENUSDT",
    "name": "IREN",
-   "last": 15.76,
-   "bid": 15.75,
-   "ask": 15.76,
+   "last": 15.25,
+   "bid": 15.22,
+   "ask": 15.26,
    "spread_pct": null,
    "reference_close": 15.78,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4384,9 +3208,9 @@
    "band_max_buy": 17.358,
    "band_max_sell": 14.202,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -1.41,
     "score": 42,
@@ -4399,15 +3223,15 @@
    "symbol": "RIBM",
    "pair": "RIBMUSDT",
    "name": "IBM",
-   "last": 246.48,
-   "bid": 245.26,
-   "ask": 247.87,
+   "last": 272.35,
+   "bid": 270.8,
+   "ask": 272.35,
    "spread_pct": null,
    "reference_close": 246.54,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4420,9 +3244,9 @@
    "band_max_buy": 271.194,
    "band_max_sell": 221.886,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.269,
     "score": 42,
@@ -4443,7 +3267,7 @@
    "reference_close_at": "2026-09-11 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4457,7 +3281,7 @@
    "band_max_sell": 119.277,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 1949.7,
+   "capture_age_h": 1966.2,
    "stale": true,
    "last_void": {
     "drift": -0.568,
@@ -4471,15 +3295,15 @@
    "symbol": "RQQQ",
    "pair": "RQQQUSDT",
    "name": "QQQ",
-   "last": 668.28,
-   "bid": 668.24,
-   "ask": 668.31,
+   "last": 657.35,
+   "bid": 657.38,
+   "ask": 657.46,
    "spread_pct": null,
    "reference_close": 670.01,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4492,9 +3316,9 @@
    "band_max_buy": 737.011,
    "band_max_sell": 603.009,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.166,
     "score": 40,
@@ -4507,15 +3331,15 @@
    "symbol": "RLITE",
    "pair": "RLITEUSDT",
    "name": "LITE",
-   "last": 552.9,
-   "bid": 552.65,
-   "ask": 552.9,
+   "last": 568.5,
+   "bid": 568.2,
+   "ask": 569.88,
    "spread_pct": null,
    "reference_close": 580.35,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4528,9 +3352,9 @@
    "band_max_buy": 638.385,
    "band_max_sell": 522.315,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.231,
     "score": 39,
@@ -4543,15 +3367,15 @@
    "symbol": "RAMD",
    "pair": "RAMDUSDT",
    "name": "AMD",
-   "last": 458.0,
-   "bid": 457.44,
-   "ask": 458.38,
+   "last": 461.15,
+   "bid": 460.32,
+   "ask": 461.58,
    "spread_pct": null,
    "reference_close": 463.7,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4564,9 +3388,9 @@
    "band_max_buy": 510.07,
    "band_max_sell": 417.33,
    "class": "large-cap",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.35,
     "score": 39,
@@ -4579,15 +3403,15 @@
    "symbol": "RCOHR",
    "pair": "RCOHRUSDT",
    "name": "COHR",
-   "last": 261.88,
-   "bid": 261.5,
-   "ask": 262.21,
+   "last": 249.3,
+   "bid": 248.97,
+   "ask": 249.98,
    "spread_pct": null,
    "reference_close": 265.86,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4600,9 +3424,9 @@
    "band_max_buy": 292.446,
    "band_max_sell": 239.274,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.596,
     "score": 38,
@@ -4615,15 +3439,15 @@
    "symbol": "RSOXS",
    "pair": "RSOXSUSDT",
    "name": "SOXS",
-   "last": 42.91,
-   "bid": 42.88,
-   "ask": 42.92,
+   "last": 44.82,
+   "bid": 44.77,
+   "ask": 44.81,
    "spread_pct": null,
    "reference_close": 41.48,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4636,9 +3460,9 @@
    "band_max_buy": 45.628,
    "band_max_sell": 37.332,
    "class": "leveraged",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.496,
     "score": 38,
@@ -4651,15 +3475,15 @@
    "symbol": "RAMAT",
    "pair": "RAMATUSDT",
    "name": "AMAT",
-   "last": 341.93,
-   "bid": 341.41,
-   "ask": 342.37,
+   "last": 326.18,
+   "bid": 325.53,
+   "ask": 327.78,
    "spread_pct": null,
    "reference_close": 345.56,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4672,9 +3496,9 @@
    "band_max_buy": 380.116,
    "band_max_sell": 311.004,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.325,
     "score": 37,
@@ -4687,15 +3511,15 @@
    "symbol": "RSTX",
    "pair": "RSTXUSDT",
    "name": "STX",
-   "last": 586.15,
-   "bid": 585.02,
-   "ask": 588.71,
+   "last": 548.39,
+   "bid": 546.88,
+   "ask": 550.32,
    "spread_pct": null,
    "reference_close": 593.65,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4708,9 +3532,9 @@
    "band_max_buy": 653.015,
    "band_max_sell": 534.285,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.163,
     "score": 37,
@@ -4731,7 +3555,7 @@
    "reference_close_at": "2026-09-11 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4745,7 +3569,7 @@
    "band_max_sell": 268.398,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 1949.7,
+   "capture_age_h": 1966.2,
    "stale": true,
    "last_void": {
     "drift": 0.325,
@@ -4759,15 +3583,15 @@
    "symbol": "RDRAM",
    "pair": "RDRAMUSDT",
    "name": "DRAM",
-   "last": 42.9,
-   "bid": 42.88,
-   "ask": 42.9,
+   "last": 41.56,
+   "bid": 41.56,
+   "ask": 41.61,
    "spread_pct": null,
    "reference_close": 42.88,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4780,9 +3604,9 @@
    "band_max_buy": 47.168,
    "band_max_sell": 38.592,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.419,
     "score": 35,
@@ -4795,15 +3619,15 @@
    "symbol": "RTSLA",
    "pair": "RTSLAUSDT",
    "name": "Tesla",
-   "last": 421.9,
-   "bid": 421.77,
-   "ask": 422.0,
+   "last": 413.2,
+   "bid": 413.01,
+   "ask": 413.6,
    "spread_pct": null,
    "reference_close": 424.46,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4816,9 +3640,9 @@
    "band_max_buy": 466.906,
    "band_max_sell": 382.014,
    "class": "large-cap",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.209,
     "score": 34,
@@ -4831,15 +3655,15 @@
    "symbol": "RAMZN",
    "pair": "RAMZNUSDT",
    "name": "Amazon",
-   "last": 263.12,
-   "bid": 262.82,
-   "ask": 263.39,
+   "last": 253.92,
+   "bid": 253.9,
+   "ask": 254.48,
    "spread_pct": null,
    "reference_close": 262.48,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4852,9 +3676,9 @@
    "band_max_buy": 288.728,
    "band_max_sell": 236.232,
    "class": "large-cap",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.159,
     "score": 34,
@@ -4867,15 +3691,15 @@
    "symbol": "RNBIS",
    "pair": "RNBISUSDT",
    "name": "NBIS",
-   "last": 101.8,
-   "bid": 101.67,
-   "ask": 102.0,
+   "last": 106.1,
+   "bid": 105.89,
+   "ask": 106.28,
    "spread_pct": null,
    "reference_close": 103.64,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4888,9 +3712,9 @@
    "band_max_buy": 114.004,
    "band_max_sell": 93.276,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.587,
     "score": 32,
@@ -4911,7 +3735,7 @@
    "reference_close_at": "2026-09-11 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4925,7 +3749,7 @@
    "band_max_sell": 101.457,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 1949.7,
+   "capture_age_h": 1966.2,
    "stale": true,
    "last_void": {
     "drift": -0.172,
@@ -4939,15 +3763,15 @@
    "symbol": "RSKHY",
    "pair": "RSKHYUSDT",
    "name": "SKHY",
-   "last": 134.66,
-   "bid": 134.69,
-   "ask": 134.71,
+   "last": 130.64,
+   "bid": 130.6,
+   "ask": 130.78,
    "spread_pct": null,
    "reference_close": 133.98,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4960,9 +3784,9 @@
    "band_max_buy": 147.378,
    "band_max_sell": 120.582,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.424,
     "score": 29,
@@ -4975,15 +3799,15 @@
    "symbol": "RRKLB",
    "pair": "RRKLBUSDT",
    "name": "Rocket Lab",
-   "last": 57.2,
-   "bid": 57.15,
-   "ask": 57.27,
+   "last": 57.03,
+   "bid": 56.9,
+   "ask": 57.07,
    "spread_pct": null,
    "reference_close": 58.19,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -4996,9 +3820,9 @@
    "band_max_buy": 64.009,
    "band_max_sell": 52.371,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.405,
     "score": 28,
@@ -5011,15 +3835,15 @@
    "symbol": "RWDC",
    "pair": "RWDCUSDT",
    "name": "WDC",
-   "last": 333.0,
-   "bid": 333.12,
-   "ask": 334.17,
+   "last": 310.85,
+   "bid": 310.1,
+   "ask": 311.4,
    "spread_pct": null,
    "reference_close": 337.22,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5032,9 +3856,9 @@
    "band_max_buy": 370.942,
    "band_max_sell": 303.498,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.27,
     "score": 28,
@@ -5047,15 +3871,15 @@
    "symbol": "RTTWO",
    "pair": "RTTWOUSDT",
    "name": "TTWO",
-   "last": 243.37,
-   "bid": 243.36,
-   "ask": 243.39,
+   "last": 227.29,
+   "bid": 227.11,
+   "ask": 228.02,
    "spread_pct": null,
    "reference_close": 240.78,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5068,9 +3892,9 @@
    "band_max_buy": 264.858,
    "band_max_sell": 216.702,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.144,
     "score": 26,
@@ -5083,15 +3907,15 @@
    "symbol": "RQQQM",
    "pair": "RQQQMUSDT",
    "name": "QQQM",
-   "last": 275.08,
-   "bid": 274.92,
-   "ask": 275.31,
+   "last": 270.66,
+   "bid": 270.69,
+   "ask": 270.73,
    "spread_pct": null,
    "reference_close": 275.85,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5104,9 +3928,9 @@
    "band_max_buy": 303.435,
    "band_max_sell": 248.265,
    "class": "leveraged",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.1,
     "score": 24,
@@ -5119,15 +3943,15 @@
    "symbol": "RMU",
    "pair": "RMUUSDT",
    "name": "Micron",
-   "last": 726.86,
-   "bid": 726.0,
-   "ask": 727.23,
+   "last": 721.44,
+   "bid": 721.0,
+   "ask": 722.48,
    "spread_pct": null,
    "reference_close": 731.58,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5140,9 +3964,9 @@
    "band_max_buy": 804.738,
    "band_max_sell": 658.422,
    "class": "large-cap",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.129,
     "score": 23,
@@ -5155,15 +3979,15 @@
    "symbol": "RGOOGL",
    "pair": "RGOOGLUSDT",
    "name": "Alphabet",
-   "last": 297.38,
-   "bid": 297.21,
-   "ask": 297.37,
+   "last": 284.4,
+   "bid": 284.05,
+   "ask": 284.67,
    "spread_pct": null,
    "reference_close": 299.975,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5176,9 +4000,9 @@
    "band_max_buy": 329.9725,
    "band_max_sell": 269.9775,
    "class": "large-cap",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.083,
     "score": 21,
@@ -5191,15 +4015,15 @@
    "symbol": "RTSM",
    "pair": "RTSMUSDT",
    "name": "TSM",
-   "last": 377.69,
-   "bid": 377.3,
-   "ask": 377.99,
+   "last": 359.7,
+   "bid": 359.2,
+   "ask": 359.76,
    "spread_pct": null,
    "reference_close": 378.32,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5212,9 +4036,9 @@
    "band_max_buy": 416.152,
    "band_max_sell": 340.488,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.128,
     "score": 19,
@@ -5227,15 +4051,15 @@
    "symbol": "RSQQQ",
    "pair": "RSQQQUSDT",
    "name": "SQQQ",
-   "last": 42.16,
-   "bid": 42.16,
-   "ask": 42.17,
+   "last": 44.22,
+   "bid": 44.2,
+   "ask": 44.22,
    "spread_pct": null,
    "reference_close": 41.87,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5248,9 +4072,9 @@
    "band_max_buy": 46.057,
    "band_max_sell": 37.683,
    "class": "leveraged",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.026,
     "score": 14,
@@ -5263,15 +4087,15 @@
    "symbol": "RNOK",
    "pair": "RNOKUSDT",
    "name": "NOK",
-   "last": 8.07,
-   "bid": 8.05,
-   "ask": 8.07,
+   "last": 7.72,
+   "bid": 7.71,
+   "ask": 7.72,
    "spread_pct": null,
    "reference_close": 8.14,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5284,9 +4108,9 @@
    "band_max_buy": 8.954,
    "band_max_sell": 7.326,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": 0.098,
     "score": 10,
@@ -5299,15 +4123,15 @@
    "symbol": "RDELL",
    "pair": "RDELLUSDT",
    "name": "DELL",
-   "last": 348.29,
-   "bid": 348.0,
-   "ask": 349.0,
+   "last": 353.23,
+   "bid": 353.19,
+   "ask": 354.42,
    "spread_pct": null,
    "reference_close": 353.01,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5320,9 +4144,9 @@
    "band_max_buy": 388.311,
    "band_max_sell": 317.709,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.093,
     "score": 10,
@@ -5335,15 +4159,15 @@
    "symbol": "RQCOM",
    "pair": "RQCOMUSDT",
    "name": "QCOM",
-   "last": 169.63,
-   "bid": 169.44,
-   "ask": 170.1,
+   "last": 163.22,
+   "bid": 162.78,
+   "ask": 163.44,
    "spread_pct": null,
    "reference_close": 170.67,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5356,9 +4180,9 @@
    "band_max_buy": 187.737,
    "band_max_sell": 153.603,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.012,
     "score": 8,
@@ -5371,15 +4195,15 @@
    "symbol": "RVRT",
    "pair": "RVRTUSDT",
    "name": "VRT",
-   "last": 201.74,
-   "bid": 200.0,
-   "ask": 201.3,
+   "last": 192.36,
+   "bid": 192.09,
+   "ask": 192.44,
    "spread_pct": null,
    "reference_close": 202.65,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5392,9 +4216,9 @@
    "band_max_buy": 222.915,
    "band_max_sell": 182.385,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.053,
     "score": 6,
@@ -5407,15 +4231,15 @@
    "symbol": "RTQQQ",
    "pair": "RTQQQUSDT",
    "name": "TQQQ",
-   "last": 52.77,
-   "bid": 52.76,
-   "ask": 52.77,
+   "last": 50.07,
+   "bid": 50.06,
+   "ask": 50.08,
    "spread_pct": null,
    "reference_close": 53.13,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5428,9 +4252,9 @@
    "band_max_buy": 58.443,
    "band_max_sell": 47.817,
    "class": "leveraged",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.055,
     "score": 5,
@@ -5451,7 +4275,7 @@
    "reference_close_at": "2026-09-11 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5465,7 +4289,7 @@
    "band_max_sell": 260.001,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 1949.7,
+   "capture_age_h": 1966.2,
    "stale": true
   },
   {
@@ -5480,7 +4304,7 @@
    "reference_close_at": "2026-09-11 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5494,7 +4318,7 @@
    "band_max_sell": 15.588,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 1949.7,
+   "capture_age_h": 1966.2,
    "stale": true
   },
   {
@@ -5509,7 +4333,7 @@
    "reference_close_at": "2026-09-11 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5523,7 +4347,7 @@
    "band_max_sell": 512.271,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 1949.7,
+   "capture_age_h": 1966.2,
    "stale": true
   },
   {
@@ -5538,7 +4362,7 @@
    "reference_close_at": "2026-09-11 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5552,7 +4376,7 @@
    "band_max_sell": 72.783,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 1949.7,
+   "capture_age_h": 1966.2,
    "stale": true
   },
   {
@@ -5567,7 +4391,7 @@
    "reference_close_at": "2026-09-11 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5581,7 +4405,7 @@
    "band_max_sell": 90.468,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 1949.7,
+   "capture_age_h": 1966.2,
    "stale": true
   },
   {
@@ -5596,7 +4420,7 @@
    "reference_close_at": "2026-09-11 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5610,7 +4434,7 @@
    "band_max_sell": 199.089,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 1949.7,
+   "capture_age_h": 1966.2,
    "stale": true
   },
   {
@@ -5625,7 +4449,7 @@
    "reference_close_at": "2026-09-11 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5639,22 +4463,22 @@
    "band_max_sell": 133.479,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 1949.7,
+   "capture_age_h": 1966.2,
    "stale": true
   },
   {
    "symbol": "RSNOW",
    "pair": "RSNOWUSDT",
    "name": "SNOW",
-   "last": 304.2,
-   "bid": 303.08,
-   "ask": 306.92,
+   "last": 274.76,
+   "bid": 274.5,
+   "ask": 276.85,
    "spread_pct": null,
    "reference_close": 299.72,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5667,23 +4491,23 @@
    "band_max_buy": 329.692,
    "band_max_sell": 269.748,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false
   },
   {
    "symbol": "RARM",
    "pair": "RARMUSDT",
    "name": "ARM",
-   "last": 176.84,
-   "bid": 177.0,
-   "ask": 177.72,
+   "last": 167.0,
+   "bid": 166.38,
+   "ask": 167.15,
    "spread_pct": null,
    "reference_close": 179.48,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5696,9 +4520,9 @@
    "band_max_buy": 197.428,
    "band_max_sell": 161.532,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true,
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false,
    "last_void": {
     "drift": -0.024,
     "score": 0,
@@ -5711,15 +4535,15 @@
    "symbol": "RISRG",
    "pair": "RISRGUSDT",
    "name": "ISRG",
-   "last": 417.74,
-   "bid": 415.0,
-   "ask": 419.84,
+   "last": 417.58,
+   "bid": 415.07,
+   "ask": 420.09,
    "spread_pct": null,
    "reference_close": 416.49,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5732,23 +4556,23 @@
    "band_max_buy": 458.139,
    "band_max_sell": 374.841,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false
   },
   {
    "symbol": "RSMH",
    "pair": "RSMHUSDT",
    "name": "SMH",
-   "last": 463.22,
-   "bid": 462.0,
-   "ask": 464.99,
+   "last": 446.59,
+   "bid": 445.5,
+   "ask": 448.75,
    "spread_pct": null,
    "reference_close": 467.13,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5761,23 +4585,23 @@
    "band_max_buy": 513.843,
    "band_max_sell": 420.417,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false
   },
   {
    "symbol": "RCSCO",
    "pair": "RCSCOUSDT",
    "name": "CSCO",
-   "last": 101.84,
-   "bid": 101.68,
-   "ask": 102.24,
+   "last": 106.88,
+   "bid": 106.34,
+   "ask": 107.0,
    "spread_pct": null,
    "reference_close": 101.68,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5790,23 +4614,23 @@
    "band_max_buy": 111.848,
    "band_max_sell": 91.512,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false
   },
   {
    "symbol": "RLMT",
    "pair": "RLMTUSDT",
    "name": "LMT",
-   "last": 599.25,
-   "bid": 595.25,
-   "ask": 603.43,
+   "last": 621.49,
+   "bid": 619.51,
+   "ask": 621.46,
    "spread_pct": null,
    "reference_close": 599.25,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5819,23 +4643,23 @@
    "band_max_buy": 659.175,
    "band_max_sell": 539.325,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false
   },
   {
    "symbol": "RCRWD",
    "pair": "RCRWDUSDT",
    "name": "CRWD",
-   "last": 230.47,
-   "bid": 230.3,
-   "ask": 231.0,
+   "last": 263.64,
+   "bid": 263.0,
+   "ask": 263.6,
    "spread_pct": null,
    "reference_close": 232.97,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5848,23 +4672,23 @@
    "band_max_buy": 256.267,
    "band_max_sell": 209.673,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false
   },
   {
    "symbol": "RAPLD",
    "pair": "RAPLDUSDT",
    "name": "APLD",
-   "last": 15.12,
-   "bid": 15.1,
-   "ask": 15.23,
+   "last": 15.04,
+   "bid": 15.02,
+   "ask": 15.07,
    "spread_pct": null,
    "reference_close": 15.29,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5877,23 +4701,23 @@
    "band_max_buy": 16.819,
    "band_max_sell": 13.761,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false
   },
   {
    "symbol": "RBB",
    "pair": "RBBUSDT",
    "name": "BB",
-   "last": 10.01,
-   "bid": 9.94,
-   "ask": 10.05,
+   "last": 10.31,
+   "bid": 10.29,
+   "ask": 10.34,
    "spread_pct": null,
    "reference_close": 10.04,
    "reference_close_at": "2026-12-01 15:00 ET",
    "fair_value": null,
    "score_applies": false,
-   "score_suppressed_reason": "US market is open (RTH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+   "score_suppressed_reason": "US market is open (NIGHT) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
    "dislocation_pct": null,
    "noise_score": null,
    "tier": null,
@@ -5906,9 +4730,9 @@
    "band_max_buy": 11.044,
    "band_max_sell": 9.036,
    "class": "other",
-   "captured": "2026-12-01 20:15 ET",
-   "capture_age_h": 39.2,
-   "stale": true
+   "captured": "2026-12-04 03:59 ET",
+   "capture_age_h": 0.0,
+   "stale": false
   }
  ]
 }
