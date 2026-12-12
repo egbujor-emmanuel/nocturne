@@ -2,7 +2,7 @@
  "symbol": "RSOXS",
  "pair": "RSOXSUSDT",
  "name": "SOXS",
- "last": 48.66,
+ "last": 48.67,
  "bid": 48.63,
  "ask": 48.68,
  "spread_pct": null,
@@ -11,8 +11,8 @@
  "fair_value": 48.62,
  "score_applies": true,
  "score_suppressed_reason": null,
- "dislocation_pct": 0.082,
- "noise_score": 4,
+ "dislocation_pct": 0.103,
+ "noise_score": 5,
  "tier": "LOW",
  "sigma_daily_pct": 9.54,
  "z": 0.01,
@@ -23,7 +23,7 @@
  "band_max_buy": 53.482,
  "band_max_sell": 43.758,
  "class": "leveraged",
- "captured": "2026-12-12 00:45 ET",
+ "captured": "2026-12-12 01:01 ET",
  "capture_age_h": 0.0,
  "stale": false
 }
