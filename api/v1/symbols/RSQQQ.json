@@ -2,8 +2,8 @@
  "symbol": "RSQQQ",
  "pair": "RSQQQUSDT",
  "name": "SQQQ",
- "last": 46.97,
- "bid": 46.96,
+ "last": 46.96,
+ "bid": 46.97,
  "ask": 47.11,
  "spread_pct": null,
  "reference_close": 47.46,
@@ -11,7 +11,7 @@
  "fair_value": 47.46,
  "score_applies": true,
  "score_suppressed_reason": null,
- "dislocation_pct": -1.032,
+ "dislocation_pct": -1.054,
  "noise_score": 90,
  "tier": "HIGH",
  "sigma_daily_pct": 4.016,
@@ -23,7 +23,7 @@
  "band_max_buy": 52.206,
  "band_max_sell": 42.714,
  "class": "leveraged",
- "captured": "2026-12-12 06:31 ET",
+ "captured": "2026-12-12 06:46 ET",
  "capture_age_h": 0.0,
  "stale": false
 }
