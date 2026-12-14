@@ -265,10 +265,29 @@
     "bottom_third_move_pct": 7.99,
     "third_size": 25
    }
+  },
+  {
+   "prediction_file": "2026-12-13_1701.json",
+   "published": "2026-12-13 17:01 ET",
+   "graded_at": "2026-12-14 11:02 ET",
+   "target": "2026-12-14 10:00 ET",
+   "n": 75,
+   "claim_1_level": {
+    "won": false,
+    "mae_model_pct": 5.487,
+    "mae_baseline_pct": 5.265,
+    "improvement_pct": -4.22
+   },
+   "claim_2_ranking": {
+    "won": false,
+    "top_third_move_pct": 2.248,
+    "bottom_third_move_pct": 8.881,
+    "third_size": 25
+   }
   }
  ],
  "summary": {
-  "rounds": 14,
+  "rounds": 15,
   "claim_1_won": 5,
   "claim_2_won": 2
  }
