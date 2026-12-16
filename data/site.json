@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T04:45:58.090797+00:00",
- "generated_et": "2026-12-15 23:45 ET",
+ "generated": "2026-12-16T05:01:17.896099+00:00",
+ "generated_et": "2026-12-16 00:01 ET",
  "session": "NIGHT",
  "is_dark": true,
  "scores_live": false,
  "next_reopen_et": "2026-12-16 09:30 ET",
- "hours_to_reopen": 9.73,
+ "hours_to_reopen": 9.48,
  "band_pct": 10.0,
  "last_void_window": [
   "2026-09-04",
@@ -105,366 +105,6 @@
  },
  "spark_series": {
   "RNVDA": [
-   [
-    1797144300,
-    128.8
-   ],
-   [
-    1797145200,
-    128.73
-   ],
-   [
-    1797146100,
-    128.73
-   ],
-   [
-    1797147000,
-    128.85
-   ],
-   [
-    1797147900,
-    128.98
-   ],
-   [
-    1797148800,
-    128.9
-   ],
-   [
-    1797149700,
-    128.85
-   ],
-   [
-    1797150600,
-    128.7
-   ],
-   [
-    1797151500,
-    128.69
-   ],
-   [
-    1797152400,
-    128.63
-   ],
-   [
-    1797153300,
-    128.65
-   ],
-   [
-    1797154200,
-    128.63
-   ],
-   [
-    1797155100,
-    128.6
-   ],
-   [
-    1797156000,
-    128.49
-   ],
-   [
-    1797156900,
-    128.4
-   ],
-   [
-    1797157800,
-    128.16
-   ],
-   [
-    1797158700,
-    128.03
-   ],
-   [
-    1797159600,
-    128.14
-   ],
-   [
-    1797160500,
-    128.04
-   ],
-   [
-    1797161400,
-    127.96
-   ],
-   [
-    1797162300,
-    127.82
-   ],
-   [
-    1797163200,
-    127.84
-   ],
-   [
-    1797164100,
-    127.94
-   ],
-   [
-    1797165000,
-    127.89
-   ],
-   [
-    1797165900,
-    127.96
-   ],
-   [
-    1797166800,
-    128.03
-   ],
-   [
-    1797167700,
-    128.04
-   ],
-   [
-    1797168600,
-    128.06
-   ],
-   [
-    1797169500,
-    128.0
-   ],
-   [
-    1797170400,
-    128.0
-   ],
-   [
-    1797171300,
-    127.96
-   ],
-   [
-    1797172200,
-    128.08
-   ],
-   [
-    1797173100,
-    127.99
-   ],
-   [
-    1797174000,
-    127.99
-   ],
-   [
-    1797174900,
-    128.02
-   ],
-   [
-    1797175800,
-    127.91
-   ],
-   [
-    1797176700,
-    127.86
-   ],
-   [
-    1797177600,
-    127.8
-   ],
-   [
-    1797178500,
-    127.69
-   ],
-   [
-    1797179400,
-    127.74
-   ],
-   [
-    1797180300,
-    127.46
-   ],
-   [
-    1797181200,
-    127.61
-   ],
-   [
-    1797182100,
-    127.68
-   ],
-   [
-    1797183000,
-    127.75
-   ],
-   [
-    1797183900,
-    127.75
-   ],
-   [
-    1797184800,
-    127.75
-   ],
-   [
-    1797185700,
-    127.81
-   ],
-   [
-    1797186600,
-    127.92
-   ],
-   [
-    1797187500,
-    127.92
-   ],
-   [
-    1797188400,
-    127.92
-   ],
-   [
-    1797189300,
-    127.92
-   ],
-   [
-    1797190200,
-    127.92
-   ],
-   [
-    1797191100,
-    127.89
-   ],
-   [
-    1797192000,
-    127.92
-   ],
-   [
-    1797192900,
-    127.85
-   ],
-   [
-    1797193800,
-    127.94
-   ],
-   [
-    1797194700,
-    127.88
-   ],
-   [
-    1797195600,
-    127.95
-   ],
-   [
-    1797195900,
-    128.04
-   ],
-   [
-    1797196500,
-    128.04
-   ],
-   [
-    1797197400,
-    128.27
-   ],
-   [
-    1797198300,
-    128.16
-   ],
-   [
-    1797199200,
-    128.19
-   ],
-   [
-    1797200100,
-    127.91
-   ],
-   [
-    1797201000,
-    127.82
-   ],
-   [
-    1797201900,
-    127.98
-   ],
-   [
-    1797202800,
-    127.85
-   ],
-   [
-    1797203700,
-    128.04
-   ],
-   [
-    1797204600,
-    128.19
-   ],
-   [
-    1797205500,
-    127.87
-   ],
-   [
-    1797206400,
-    127.71
-   ],
-   [
-    1797207300,
-    128.37
-   ],
-   [
-    1797208200,
-    128.33
-   ],
-   [
-    1797209100,
-    128.53
-   ],
-   [
-    1797210000,
-    128.95
-   ],
-   [
-    1797210900,
-    128.8
-   ],
-   [
-    1797211800,
-    128.45
-   ],
-   [
-    1797212700,
-    127.66
-   ],
-   [
-    1797213600,
-    126.84
-   ],
-   [
-    1797214500,
-    126.98
-   ],
-   [
-    1797215400,
-    127.72
-   ],
-   [
-    1797216300,
-    127.68
-   ],
-   [
-    1797217200,
-    127.34
-   ],
-   [
-    1797218100,
-    127.8
-   ],
-   [
-    1797219000,
-    127.69
-   ],
-   [
-    1797219900,
-    127.8
-   ],
-   [
-    1797220800,
-    127.96
-   ],
-   [
-    1797221700,
-    127.8
-   ],
-   [
-    1797222600,
-    127.91
-   ],
-   [
-    1797223500,
-    127.62
-   ],
    [
     1797224400,
     127.92
@@ -984,369 +624,13 @@
    [
     1797396300,
     120.3
+   ],
+   [
+    1797397200,
+    121.14
    ]
   ],
   "RAAPL": [
-   [
-    1797144300,
-    340.16
-   ],
-   [
-    1797145200,
-    340.16
-   ],
-   [
-    1797146100,
-    340.16
-   ],
-   [
-    1797147000,
-    340.16
-   ],
-   [
-    1797147900,
-    340.29
-   ],
-   [
-    1797148800,
-    340.29
-   ],
-   [
-    1797149700,
-    340.29
-   ],
-   [
-    1797150600,
-    340.29
-   ],
-   [
-    1797151500,
-    340.29
-   ],
-   [
-    1797152400,
-    340.29
-   ],
-   [
-    1797153300,
-    340.29
-   ],
-   [
-    1797154200,
-    340.29
-   ],
-   [
-    1797155100,
-    340.29
-   ],
-   [
-    1797156000,
-    340.29
-   ],
-   [
-    1797156900,
-    340.29
-   ],
-   [
-    1797157800,
-    340.29
-   ],
-   [
-    1797158700,
-    340.29
-   ],
-   [
-    1797159600,
-    340.29
-   ],
-   [
-    1797160500,
-    340.12
-   ],
-   [
-    1797161400,
-    340.12
-   ],
-   [
-    1797162300,
-    339.97
-   ],
-   [
-    1797163200,
-    339.97
-   ],
-   [
-    1797164100,
-    339.97
-   ],
-   [
-    1797165000,
-    339.97
-   ],
-   [
-    1797165900,
-    339.97
-   ],
-   [
-    1797166800,
-    339.97
-   ],
-   [
-    1797167700,
-    339.97
-   ],
-   [
-    1797168600,
-    339.67
-   ],
-   [
-    1797169500,
-    339.55
-   ],
-   [
-    1797170400,
-    339.55
-   ],
-   [
-    1797171300,
-    339.55
-   ],
-   [
-    1797172200,
-    339.55
-   ],
-   [
-    1797173100,
-    339.55
-   ],
-   [
-    1797174000,
-    339.55
-   ],
-   [
-    1797174900,
-    339.55
-   ],
-   [
-    1797175800,
-    340.13
-   ],
-   [
-    1797176700,
-    340.13
-   ],
-   [
-    1797177600,
-    340.13
-   ],
-   [
-    1797178500,
-    340.13
-   ],
-   [
-    1797179400,
-    340.13
-   ],
-   [
-    1797180300,
-    340.13
-   ],
-   [
-    1797181200,
-    339.85
-   ],
-   [
-    1797182100,
-    339.85
-   ],
-   [
-    1797183000,
-    339.85
-   ],
-   [
-    1797183900,
-    339.85
-   ],
-   [
-    1797184800,
-    339.85
-   ],
-   [
-    1797185700,
-    339.85
-   ],
-   [
-    1797186600,
-    339.85
-   ],
-   [
-    1797187500,
-    339.85
-   ],
-   [
-    1797188400,
-    339.85
-   ],
-   [
-    1797189300,
-    339.85
-   ],
-   [
-    1797190200,
-    339.85
-   ],
-   [
-    1797191100,
-    339.85
-   ],
-   [
-    1797192000,
-    339.85
-   ],
-   [
-    1797192900,
-    339.85
-   ],
-   [
-    1797193800,
-    339.85
-   ],
-   [
-    1797194700,
-    339.85
-   ],
-   [
-    1797195600,
-    340.13
-   ],
-   [
-    1797195900,
-    340.13
-   ],
-   [
-    1797196500,
-    340.13
-   ],
-   [
-    1797197400,
-    340.13
-   ],
-   [
-    1797198300,
-    340.13
-   ],
-   [
-    1797199200,
-    340.13
-   ],
-   [
-    1797200100,
-    340.13
-   ],
-   [
-    1797201000,
-    339.77
-   ],
-   [
-    1797201900,
-    339.77
-   ],
-   [
-    1797202800,
-    339.77
-   ],
-   [
-    1797203700,
-    339.77
-   ],
-   [
-    1797204600,
-    339.73
-   ],
-   [
-    1797205500,
-    339.73
-   ],
-   [
-    1797206400,
-    339.27
-   ],
-   [
-    1797207300,
-    339.27
-   ],
-   [
-    1797208200,
-    339.27
-   ],
-   [
-    1797209100,
-    339.27
-   ],
-   [
-    1797210000,
-    340.2
-   ],
-   [
-    1797210900,
-    339.82
-   ],
-   [
-    1797211800,
-    340.16
-   ],
-   [
-    1797212700,
-    339.7
-   ],
-   [
-    1797213600,
-    339.5
-   ],
-   [
-    1797214500,
-    340.06
-   ],
-   [
-    1797215400,
-    340.0
-   ],
-   [
-    1797216300,
-    340.09
-   ],
-   [
-    1797217200,
-    339.91
-   ],
-   [
-    1797218100,
-    340.11
-   ],
-   [
-    1797219000,
-    340.05
-   ],
-   [
-    1797219900,
-    340.0
-   ],
-   [
-    1797220800,
-    339.99
-   ],
-   [
-    1797221700,
-    339.99
-   ],
-   [
-    1797222600,
-    340.06
-   ],
-   [
-    1797223500,
-    339.9
-   ],
    [
     1797224400,
     339.95
@@ -1866,369 +1150,13 @@
    [
     1797396300,
     329.14
+   ],
+   [
+    1797397200,
+    329.24
    ]
   ],
   "RTSLA": [
-   [
-    1797144300,
-    352.93
-   ],
-   [
-    1797145200,
-    352.61
-   ],
-   [
-    1797146100,
-    352.61
-   ],
-   [
-    1797147000,
-    352.82
-   ],
-   [
-    1797147900,
-    353.09
-   ],
-   [
-    1797148800,
-    353.09
-   ],
-   [
-    1797149700,
-    353.11
-   ],
-   [
-    1797150600,
-    353.18
-   ],
-   [
-    1797151500,
-    353.18
-   ],
-   [
-    1797152400,
-    353.1
-   ],
-   [
-    1797153300,
-    353.09
-   ],
-   [
-    1797154200,
-    353.0
-   ],
-   [
-    1797155100,
-    352.93
-   ],
-   [
-    1797156000,
-    352.92
-   ],
-   [
-    1797156900,
-    352.61
-   ],
-   [
-    1797157800,
-    352.39
-   ],
-   [
-    1797158700,
-    352.35
-   ],
-   [
-    1797159600,
-    352.35
-   ],
-   [
-    1797160500,
-    352.57
-   ],
-   [
-    1797161400,
-    352.57
-   ],
-   [
-    1797162300,
-    351.94
-   ],
-   [
-    1797163200,
-    351.94
-   ],
-   [
-    1797164100,
-    352.31
-   ],
-   [
-    1797165000,
-    352.24
-   ],
-   [
-    1797165900,
-    352.31
-   ],
-   [
-    1797166800,
-    352.37
-   ],
-   [
-    1797167700,
-    352.37
-   ],
-   [
-    1797168600,
-    352.34
-   ],
-   [
-    1797169500,
-    352.19
-   ],
-   [
-    1797170400,
-    352.19
-   ],
-   [
-    1797171300,
-    352.19
-   ],
-   [
-    1797172200,
-    352.47
-   ],
-   [
-    1797173100,
-    352.47
-   ],
-   [
-    1797174000,
-    352.47
-   ],
-   [
-    1797174900,
-    352.52
-   ],
-   [
-    1797175800,
-    352.38
-   ],
-   [
-    1797176700,
-    352.38
-   ],
-   [
-    1797177600,
-    352.38
-   ],
-   [
-    1797178500,
-    352.21
-   ],
-   [
-    1797179400,
-    352.12
-   ],
-   [
-    1797180300,
-    351.81
-   ],
-   [
-    1797181200,
-    351.9
-   ],
-   [
-    1797182100,
-    352.06
-   ],
-   [
-    1797183000,
-    352.17
-   ],
-   [
-    1797183900,
-    352.28
-   ],
-   [
-    1797184800,
-    352.36
-   ],
-   [
-    1797185700,
-    352.57
-   ],
-   [
-    1797186600,
-    352.59
-   ],
-   [
-    1797187500,
-    352.59
-   ],
-   [
-    1797188400,
-    352.36
-   ],
-   [
-    1797189300,
-    352.36
-   ],
-   [
-    1797190200,
-    352.43
-   ],
-   [
-    1797191100,
-    352.4
-   ],
-   [
-    1797192000,
-    352.49
-   ],
-   [
-    1797192900,
-    352.57
-   ],
-   [
-    1797193800,
-    352.73
-   ],
-   [
-    1797194700,
-    352.81
-   ],
-   [
-    1797195600,
-    352.84
-   ],
-   [
-    1797195900,
-    352.84
-   ],
-   [
-    1797196500,
-    352.84
-   ],
-   [
-    1797197400,
-    352.84
-   ],
-   [
-    1797198300,
-    352.71
-   ],
-   [
-    1797199200,
-    352.71
-   ],
-   [
-    1797200100,
-    352.66
-   ],
-   [
-    1797201000,
-    352.35
-   ],
-   [
-    1797201900,
-    352.35
-   ],
-   [
-    1797202800,
-    352.19
-   ],
-   [
-    1797203700,
-    351.82
-   ],
-   [
-    1797204600,
-    352.39
-   ],
-   [
-    1797205500,
-    352.11
-   ],
-   [
-    1797206400,
-    351.25
-   ],
-   [
-    1797207300,
-    352.03
-   ],
-   [
-    1797208200,
-    351.87
-   ],
-   [
-    1797209100,
-    352.46
-   ],
-   [
-    1797210000,
-    352.51
-   ],
-   [
-    1797210900,
-    353.01
-   ],
-   [
-    1797211800,
-    353.5
-   ],
-   [
-    1797212700,
-    353.55
-   ],
-   [
-    1797213600,
-    351.79
-   ],
-   [
-    1797214500,
-    352.01
-   ],
-   [
-    1797215400,
-    353.18
-   ],
-   [
-    1797216300,
-    353.83
-   ],
-   [
-    1797217200,
-    354.33
-   ],
-   [
-    1797218100,
-    354.19
-   ],
-   [
-    1797219000,
-    353.1
-   ],
-   [
-    1797219900,
-    354.41
-   ],
-   [
-    1797220800,
-    355.09
-   ],
-   [
-    1797221700,
-    354.2
-   ],
-   [
-    1797222600,
-    354.12
-   ],
-   [
-    1797223500,
-    353.61
-   ],
    [
     1797224400,
     354.59
@@ -2748,6 +1676,10 @@
    [
     1797396300,
     368.24
+   ],
+   [
+    1797397200,
+    369.0
    ]
   ]
  },
@@ -2935,9 +1867,9 @@
    "symbol": "RBE",
    "pair": "RBEUSDT",
    "name": "BE",
-   "last": 182.39,
-   "bid": 182.1,
-   "ask": 182.39,
+   "last": 183.03,
+   "bid": 182.76,
+   "ask": 183.22,
    "spread_pct": null,
    "reference_close": 178.16,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -2956,7 +1888,7 @@
    "band_max_buy": 195.976,
    "band_max_sell": 160.344,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -2971,9 +1903,9 @@
    "symbol": "RCRCL",
    "pair": "RCRCLUSDT",
    "name": "Circle",
-   "last": 40.94,
-   "bid": 40.87,
-   "ask": 40.96,
+   "last": 41.05,
+   "bid": 41.03,
+   "ask": 41.09,
    "spread_pct": null,
    "reference_close": 40.77,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -2992,7 +1924,7 @@
    "band_max_buy": 44.847,
    "band_max_sell": 36.693,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3007,9 +1939,9 @@
    "symbol": "RHOOD",
    "pair": "RHOODUSDT",
    "name": "Robinhood",
-   "last": 64.5,
-   "bid": 64.46,
-   "ask": 64.56,
+   "last": 64.71,
+   "bid": 64.63,
+   "ask": 64.73,
    "spread_pct": null,
    "reference_close": 63.93,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3028,7 +1960,7 @@
    "band_max_buy": 70.323,
    "band_max_sell": 57.537,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3043,9 +1975,9 @@
    "symbol": "RIONQ",
    "pair": "RIONQUSDT",
    "name": "IONQ",
-   "last": 29.97,
-   "bid": 29.92,
-   "ask": 29.95,
+   "last": 29.95,
+   "bid": 29.94,
+   "ask": 29.99,
    "spread_pct": null,
    "reference_close": 29.76,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3064,7 +1996,7 @@
    "band_max_buy": 32.736,
    "band_max_sell": 26.784,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3079,9 +2011,9 @@
    "symbol": "RSOXX",
    "pair": "RSOXXUSDT",
    "name": "SOXX",
-   "last": 131.0,
-   "bid": 130.91,
-   "ask": 131.0,
+   "last": 131.49,
+   "bid": 131.45,
+   "ask": 131.55,
    "spread_pct": null,
    "reference_close": 128.4,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3100,7 +2032,7 @@
    "band_max_buy": 141.24,
    "band_max_sell": 115.56,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3115,9 +2047,9 @@
    "symbol": "RPLTR",
    "pair": "RPLTRUSDT",
    "name": "Palantir",
-   "last": 180.2,
-   "bid": 180.05,
-   "ask": 180.38,
+   "last": 180.54,
+   "bid": 180.24,
+   "ask": 180.82,
    "spread_pct": null,
    "reference_close": 177.96,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3136,7 +2068,7 @@
    "band_max_buy": 195.756,
    "band_max_sell": 160.164,
    "class": "large-cap",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3151,9 +2083,9 @@
    "symbol": "RSNDK",
    "pair": "RSNDKUSDT",
    "name": "SanDisk",
-   "last": 83.93,
-   "bid": 83.88,
-   "ask": 83.95,
+   "last": 84.33,
+   "bid": 84.32,
+   "ask": 84.39,
    "spread_pct": null,
    "reference_close": 82.25,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3172,7 +2104,7 @@
    "band_max_buy": 90.475,
    "band_max_sell": 74.025,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3187,9 +2119,9 @@
    "symbol": "RORCL",
    "pair": "RORCLUSDT",
    "name": "Oracle",
-   "last": 109.41,
-   "bid": 109.38,
-   "ask": 109.45,
+   "last": 109.72,
+   "bid": 109.66,
+   "ask": 109.78,
    "spread_pct": null,
    "reference_close": 108.32,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3208,7 +2140,7 @@
    "band_max_buy": 119.152,
    "band_max_sell": 97.488,
    "class": "large-cap",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3224,7 +2156,7 @@
    "pair": "RKOUSDT",
    "name": "KO",
    "last": 93.28,
-   "bid": 93.18,
+   "bid": 93.19,
    "ask": 93.23,
    "spread_pct": null,
    "reference_close": 93.33,
@@ -3244,7 +2176,7 @@
    "band_max_buy": 102.663,
    "band_max_sell": 83.997,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3259,9 +2191,9 @@
    "symbol": "RAVGO",
    "pair": "RAVGOUSDT",
    "name": "Broadcom",
-   "last": 354.33,
-   "bid": 354.23,
-   "ask": 354.95,
+   "last": 355.65,
+   "bid": 355.06,
+   "ask": 355.95,
    "spread_pct": null,
    "reference_close": 349.95,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3280,7 +2212,7 @@
    "band_max_buy": 384.945,
    "band_max_sell": 314.955,
    "class": "large-cap",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3295,9 +2227,9 @@
    "symbol": "RSPCX",
    "pair": "RSPCXUSDT",
    "name": "SPCX",
-   "last": 149.71,
-   "bid": 149.68,
-   "ask": 149.72,
+   "last": 149.91,
+   "bid": 149.93,
+   "ask": 149.97,
    "spread_pct": null,
    "reference_close": 149.25,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3316,7 +2248,7 @@
    "band_max_buy": 164.175,
    "band_max_sell": 134.325,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3331,9 +2263,9 @@
    "symbol": "RVOO",
    "pair": "RVOOUSDT",
    "name": "VOO",
-   "last": 636.7,
-   "bid": 636.67,
-   "ask": 636.73,
+   "last": 637.06,
+   "bid": 637.06,
+   "ask": 637.13,
    "spread_pct": null,
    "reference_close": 633.02,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3352,7 +2284,7 @@
    "band_max_buy": 696.322,
    "band_max_sell": 569.718,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3368,8 +2300,8 @@
    "pair": "RSTRCUSDT",
    "name": "STRC",
    "last": 92.08,
-   "bid": 92.34,
-   "ask": 92.94,
+   "bid": 92.46,
+   "ask": 93.0,
    "spread_pct": null,
    "reference_close": 92.43,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3388,7 +2320,7 @@
    "band_max_buy": 101.673,
    "band_max_sell": 83.187,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3403,9 +2335,9 @@
    "symbol": "RMETA",
    "pair": "RMETAUSDT",
    "name": "Meta",
-   "last": 663.79,
-   "bid": 663.17,
-   "ask": 664.27,
+   "last": 664.85,
+   "bid": 663.81,
+   "ask": 664.73,
    "spread_pct": null,
    "reference_close": 657.72,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3424,7 +2356,7 @@
    "band_max_buy": 723.492,
    "band_max_sell": 591.948,
    "class": "large-cap",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3440,8 +2372,8 @@
    "pair": "RMARAUSDT",
    "name": "MARA",
    "last": 4.36,
-   "bid": 4.35,
-   "ask": 4.36,
+   "bid": 4.36,
+   "ask": 4.38,
    "spread_pct": null,
    "reference_close": 4.31,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3460,7 +2392,7 @@
    "band_max_buy": 4.741,
    "band_max_sell": 3.879,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3475,9 +2407,9 @@
    "symbol": "RCRWV",
    "pair": "RCRWVUSDT",
    "name": "CRWV",
-   "last": 42.07,
-   "bid": 42.06,
-   "ask": 42.09,
+   "last": 42.36,
+   "bid": 42.28,
+   "ask": 42.36,
    "spread_pct": null,
    "reference_close": 41.24,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3496,7 +2428,7 @@
    "band_max_buy": 45.364,
    "band_max_sell": 37.116,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3533,7 +2465,7 @@
    "band_max_sell": 1707.633,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 2250.0,
+   "capture_age_h": 2250.3,
    "stale": true,
    "last_void": {
     "drift": 0.46,
@@ -3547,9 +2479,9 @@
    "symbol": "RSLV",
    "pair": "RSLVUSDT",
    "name": "SLV",
-   "last": 38.56,
+   "last": 38.42,
    "bid": 38.44,
-   "ask": 38.47,
+   "ask": 38.46,
    "spread_pct": null,
    "reference_close": 38.58,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3568,7 +2500,7 @@
    "band_max_buy": 42.438,
    "band_max_sell": 34.722,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3605,7 +2537,7 @@
    "band_max_sell": 53.109,
    "class": "leveraged",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 2250.0,
+   "capture_age_h": 2250.3,
    "stale": true,
    "last_void": {
     "drift": 1.006,
@@ -3619,9 +2551,9 @@
    "symbol": "RINTC",
    "pair": "RINTCUSDT",
    "name": "Intel",
-   "last": 52.36,
-   "bid": 52.36,
-   "ask": 52.39,
+   "last": 52.5,
+   "bid": 52.49,
+   "ask": 52.52,
    "spread_pct": null,
    "reference_close": 51.32,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3640,7 +2572,7 @@
    "band_max_buy": 56.452,
    "band_max_sell": 46.188,
    "class": "large-cap",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3677,7 +2609,7 @@
    "band_max_sell": 139.41,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 2250.0,
+   "capture_age_h": 2250.3,
    "stale": true,
    "last_void": {
     "drift": -0.906,
@@ -3713,7 +2645,7 @@
    "band_max_sell": 70.029,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 2250.0,
+   "capture_age_h": 2250.3,
    "stale": true,
    "last_void": {
     "drift": 0.407,
@@ -3727,9 +2659,9 @@
    "symbol": "RMSFT",
    "pair": "RMSFTUSDT",
    "name": "Microsoft",
-   "last": 424.66,
-   "bid": 424.47,
-   "ask": 424.92,
+   "last": 425.3,
+   "bid": 424.74,
+   "ask": 425.33,
    "spread_pct": null,
    "reference_close": 422.28,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3748,7 +2680,7 @@
    "band_max_buy": 464.508,
    "band_max_sell": 380.052,
    "class": "large-cap",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3763,9 +2695,9 @@
    "symbol": "RHIMS",
    "pair": "RHIMSUSDT",
    "name": "HIMS",
-   "last": 12.16,
+   "last": 12.17,
    "bid": 12.09,
-   "ask": 12.16,
+   "ask": 12.38,
    "spread_pct": null,
    "reference_close": 12.04,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3784,7 +2716,7 @@
    "band_max_buy": 13.244,
    "band_max_sell": 10.836,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3820,7 +2752,7 @@
    "band_max_buy": 47.696,
    "band_max_sell": 39.024,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3857,7 +2789,7 @@
    "band_max_sell": 21.51,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 2250.0,
+   "capture_age_h": 2250.3,
    "stale": true,
    "last_void": {
     "drift": -0.865,
@@ -3872,7 +2804,7 @@
    "pair": "RADBEUSDT",
    "name": "ADBE",
    "last": 198.67,
-   "bid": 198.1,
+   "bid": 198.11,
    "ask": 199.13,
    "spread_pct": null,
    "reference_close": 198.12,
@@ -3892,7 +2824,7 @@
    "band_max_buy": 217.932,
    "band_max_sell": 178.308,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3907,9 +2839,9 @@
    "symbol": "RMSTR",
    "pair": "RMSTRUSDT",
    "name": "Strategy",
-   "last": 56.73,
-   "bid": 56.68,
-   "ask": 56.79,
+   "last": 56.98,
+   "bid": 56.97,
+   "ask": 57.03,
    "spread_pct": null,
    "reference_close": 56.76,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3928,7 +2860,7 @@
    "band_max_buy": 62.436,
    "band_max_sell": 51.084,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3943,9 +2875,9 @@
    "symbol": "RAAOI",
    "pair": "RAAOIUSDT",
    "name": "AAOI",
-   "last": 32.46,
-   "bid": 32.42,
-   "ask": 32.52,
+   "last": 32.64,
+   "bid": 32.61,
+   "ask": 32.72,
    "spread_pct": null,
    "reference_close": 31.72,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -3964,7 +2896,7 @@
    "band_max_buy": 34.892,
    "band_max_sell": 28.548,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -3979,9 +2911,9 @@
    "symbol": "REWY",
    "pair": "REWYUSDT",
    "name": "EWY",
-   "last": 120.55,
-   "bid": 120.46,
-   "ask": 120.55,
+   "last": 120.96,
+   "bid": 120.87,
+   "ask": 120.97,
    "spread_pct": null,
    "reference_close": 119.32,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4000,7 +2932,7 @@
    "band_max_buy": 131.252,
    "band_max_sell": 107.388,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4015,9 +2947,9 @@
    "symbol": "RNVDA",
    "pair": "RNVDAUSDT",
    "name": "Nvidia",
-   "last": 120.3,
-   "bid": 120.33,
-   "ask": 120.4,
+   "last": 121.14,
+   "bid": 121.15,
+   "ask": 121.2,
    "spread_pct": null,
    "reference_close": 119.22,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4036,7 +2968,7 @@
    "band_max_buy": 131.142,
    "band_max_sell": 107.298,
    "class": "large-cap",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4051,9 +2983,9 @@
    "symbol": "RSPY",
    "pair": "RSPYUSDT",
    "name": "SPY",
-   "last": 692.74,
-   "bid": 692.69,
-   "ask": 692.78,
+   "last": 693.13,
+   "bid": 693.08,
+   "ask": 693.16,
    "spread_pct": null,
    "reference_close": 688.57,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4072,7 +3004,7 @@
    "band_max_buy": 757.427,
    "band_max_sell": 619.713,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4087,9 +3019,9 @@
    "symbol": "RBABA",
    "pair": "RBABAUSDT",
    "name": "Alibaba",
-   "last": 83.3,
-   "bid": 83.2,
-   "ask": 83.3,
+   "last": 83.5,
+   "bid": 83.42,
+   "ask": 83.62,
    "spread_pct": null,
    "reference_close": 82.9,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4108,7 +3040,7 @@
    "band_max_buy": 91.19,
    "band_max_sell": 74.61,
    "class": "large-cap",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4123,9 +3055,9 @@
    "symbol": "RMRVL",
    "pair": "RMRVLUSDT",
    "name": "Marvell",
-   "last": 152.87,
-   "bid": 152.87,
-   "ask": 153.05,
+   "last": 153.7,
+   "bid": 153.62,
+   "ask": 153.77,
    "spread_pct": null,
    "reference_close": 149.16,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4144,7 +3076,7 @@
    "band_max_buy": 164.076,
    "band_max_sell": 134.244,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4159,9 +3091,9 @@
    "symbol": "RONDS",
    "pair": "RONDSUSDT",
    "name": "ONDS",
-   "last": 3.68,
-   "bid": 3.67,
-   "ask": 3.69,
+   "last": 3.69,
+   "bid": 3.68,
+   "ask": 3.7,
    "spread_pct": null,
    "reference_close": 3.63,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4180,7 +3112,7 @@
    "band_max_buy": 3.993,
    "band_max_sell": 3.267,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4195,9 +3127,9 @@
    "symbol": "RAXTI",
    "pair": "RAXTIUSDT",
    "name": "AXTI",
-   "last": 32.57,
-   "bid": 32.52,
-   "ask": 32.63,
+   "last": 32.78,
+   "bid": 32.75,
+   "ask": 32.83,
    "spread_pct": null,
    "reference_close": 31.68,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4216,7 +3148,7 @@
    "band_max_buy": 34.848,
    "band_max_sell": 28.512,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4231,9 +3163,9 @@
    "symbol": "RGLW",
    "pair": "RGLWUSDT",
    "name": "GLW",
-   "last": 101.1,
-   "bid": 100.91,
-   "ask": 101.13,
+   "last": 101.21,
+   "bid": 101.18,
+   "ask": 101.56,
    "spread_pct": null,
    "reference_close": 99.16,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4252,7 +3184,7 @@
    "band_max_buy": 109.076,
    "band_max_sell": 89.244,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4267,9 +3199,9 @@
    "symbol": "RASTS",
    "pair": "RASTSUSDT",
    "name": "AST SpaceMobile",
-   "last": 23.33,
-   "bid": 23.27,
-   "ask": 23.35,
+   "last": 23.37,
+   "bid": 23.34,
+   "ask": 23.4,
    "spread_pct": null,
    "reference_close": 22.98,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4288,7 +3220,7 @@
    "band_max_buy": 25.278,
    "band_max_sell": 20.682,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4303,9 +3235,9 @@
    "symbol": "RASML",
    "pair": "RASMLUSDT",
    "name": "ASML",
-   "last": 1303.2,
-   "bid": 1300.9,
-   "ask": 1302.66,
+   "last": 1304.48,
+   "bid": 1301.84,
+   "ask": 1306.02,
    "spread_pct": null,
    "reference_close": 1271.99,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4324,7 +3256,7 @@
    "band_max_buy": 1399.189,
    "band_max_sell": 1144.791,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4340,7 +3272,7 @@
    "pair": "RAPPUSDT",
    "name": "APP",
    "last": 436.05,
-   "bid": 430.14,
+   "bid": 432.68,
    "ask": 437.68,
    "spread_pct": null,
    "reference_close": 432.54,
@@ -4360,7 +3292,7 @@
    "band_max_buy": 475.794,
    "band_max_sell": 389.286,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4375,9 +3307,9 @@
    "symbol": "RCOIN",
    "pair": "RCOINUSDT",
    "name": "Coinbase",
-   "last": 90.31,
-   "bid": 90.28,
-   "ask": 90.51,
+   "last": 90.6,
+   "bid": 90.52,
+   "ask": 90.67,
    "spread_pct": null,
    "reference_close": 90.3,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4396,7 +3328,7 @@
    "band_max_buy": 99.33,
    "band_max_sell": 81.27,
    "class": "large-cap",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4411,8 +3343,8 @@
    "symbol": "RAAPL",
    "pair": "RAAPLUSDT",
    "name": "Apple",
-   "last": 329.14,
-   "bid": 329.0,
+   "last": 329.24,
+   "bid": 329.12,
    "ask": 329.4,
    "spread_pct": null,
    "reference_close": 327.68,
@@ -4432,7 +3364,7 @@
    "band_max_buy": 360.448,
    "band_max_sell": 294.912,
    "class": "large-cap",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4447,9 +3379,9 @@
    "symbol": "RIREN",
    "pair": "RIRENUSDT",
    "name": "IREN",
-   "last": 12.11,
-   "bid": 12.1,
-   "ask": 12.12,
+   "last": 12.18,
+   "bid": 12.16,
+   "ask": 12.18,
    "spread_pct": null,
    "reference_close": 11.84,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4468,7 +3400,7 @@
    "band_max_buy": 13.024,
    "band_max_sell": 10.656,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4484,7 +3416,7 @@
    "pair": "RIBMUSDT",
    "name": "IBM",
    "last": 266.74,
-   "bid": 264.66,
+   "bid": 264.65,
    "ask": 266.46,
    "spread_pct": null,
    "reference_close": 265.64,
@@ -4504,7 +3436,7 @@
    "band_max_buy": 292.204,
    "band_max_sell": 239.076,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4541,7 +3473,7 @@
    "band_max_sell": 119.277,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 2250.0,
+   "capture_age_h": 2250.3,
    "stale": true,
    "last_void": {
     "drift": -0.568,
@@ -4555,9 +3487,9 @@
    "symbol": "RQQQ",
    "pair": "RQQQUSDT",
    "name": "QQQ",
-   "last": 632.55,
-   "bid": 632.49,
-   "ask": 632.57,
+   "last": 633.36,
+   "bid": 633.38,
+   "ask": 633.47,
    "spread_pct": null,
    "reference_close": 626.53,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4576,7 +3508,7 @@
    "band_max_buy": 689.183,
    "band_max_sell": 563.877,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4591,9 +3523,9 @@
    "symbol": "RLITE",
    "pair": "RLITEUSDT",
    "name": "LITE",
-   "last": 600.1,
-   "bid": 599.59,
-   "ask": 600.83,
+   "last": 603.34,
+   "bid": 602.3,
+   "ask": 603.98,
    "spread_pct": null,
    "reference_close": 585.28,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4612,7 +3544,7 @@
    "band_max_buy": 643.808,
    "band_max_sell": 526.752,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4627,9 +3559,9 @@
    "symbol": "RAMD",
    "pair": "RAMDUSDT",
    "name": "AMD",
-   "last": 426.24,
-   "bid": 426.08,
-   "ask": 426.75,
+   "last": 428.22,
+   "bid": 428.09,
+   "ask": 428.65,
    "spread_pct": null,
    "reference_close": 415.79,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4648,7 +3580,7 @@
    "band_max_buy": 457.369,
    "band_max_sell": 374.211,
    "class": "large-cap",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4663,9 +3595,9 @@
    "symbol": "RCOHR",
    "pair": "RCOHRUSDT",
    "name": "COHR",
-   "last": 256.02,
-   "bid": 255.89,
-   "ask": 257.21,
+   "last": 257.45,
+   "bid": 257.11,
+   "ask": 257.84,
    "spread_pct": null,
    "reference_close": 251.19,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4684,7 +3616,7 @@
    "band_max_buy": 276.309,
    "band_max_sell": 226.071,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4699,9 +3631,9 @@
    "symbol": "RSOXS",
    "pair": "RSOXSUSDT",
    "name": "SOXS",
-   "last": 51.25,
-   "bid": 51.19,
-   "ask": 51.33,
+   "last": 50.62,
+   "bid": 50.52,
+   "ask": 50.59,
    "spread_pct": null,
    "reference_close": 54.46,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4720,7 +3652,7 @@
    "band_max_buy": 59.906,
    "band_max_sell": 49.014,
    "class": "leveraged",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4735,9 +3667,9 @@
    "symbol": "RAMAT",
    "pair": "RAMATUSDT",
    "name": "AMAT",
-   "last": 297.3,
-   "bid": 296.16,
-   "ask": 297.9,
+   "last": 298.37,
+   "bid": 297.15,
+   "ask": 299.01,
    "spread_pct": null,
    "reference_close": 290.13,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4756,7 +3688,7 @@
    "band_max_buy": 319.143,
    "band_max_sell": 261.117,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4771,9 +3703,9 @@
    "symbol": "RSTX",
    "pair": "RSTXUSDT",
    "name": "STX",
-   "last": 523.35,
-   "bid": 522.28,
-   "ask": 526.0,
+   "last": 526.28,
+   "bid": 525.55,
+   "ask": 528.86,
    "spread_pct": null,
    "reference_close": 510.69,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4792,7 +3724,7 @@
    "band_max_buy": 561.759,
    "band_max_sell": 459.621,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4829,7 +3761,7 @@
    "band_max_sell": 268.398,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 2250.0,
+   "capture_age_h": 2250.3,
    "stale": true,
    "last_void": {
     "drift": 0.325,
@@ -4843,9 +3775,9 @@
    "symbol": "RDRAM",
    "pair": "RDRAMUSDT",
    "name": "DRAM",
-   "last": 39.5,
-   "bid": 39.51,
-   "ask": 39.57,
+   "last": 39.75,
+   "bid": 39.71,
+   "ask": 39.78,
    "spread_pct": null,
    "reference_close": 38.5,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4864,7 +3796,7 @@
    "band_max_buy": 42.35,
    "band_max_sell": 34.65,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4879,9 +3811,9 @@
    "symbol": "RTSLA",
    "pair": "RTSLAUSDT",
    "name": "Tesla",
-   "last": 368.24,
-   "bid": 368.23,
-   "ask": 368.46,
+   "last": 369.0,
+   "bid": 368.8,
+   "ask": 368.94,
    "spread_pct": null,
    "reference_close": 366.18,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4900,7 +3832,7 @@
    "band_max_buy": 402.798,
    "band_max_sell": 329.562,
    "class": "large-cap",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4915,9 +3847,9 @@
    "symbol": "RAMZN",
    "pair": "RAMZNUSDT",
    "name": "Amazon",
-   "last": 252.02,
-   "bid": 251.97,
-   "ask": 252.29,
+   "last": 252.11,
+   "bid": 252.12,
+   "ask": 252.39,
    "spread_pct": null,
    "reference_close": 250.87,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4936,7 +3868,7 @@
    "band_max_buy": 275.957,
    "band_max_sell": 225.783,
    "class": "large-cap",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -4951,9 +3883,9 @@
    "symbol": "RNBIS",
    "pair": "RNBISUSDT",
    "name": "NBIS",
-   "last": 87.37,
-   "bid": 87.33,
-   "ask": 87.43,
+   "last": 87.89,
+   "bid": 87.78,
+   "ask": 87.91,
    "spread_pct": null,
    "reference_close": 85.57,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -4972,7 +3904,7 @@
    "band_max_buy": 94.127,
    "band_max_sell": 77.013,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -5009,7 +3941,7 @@
    "band_max_sell": 101.457,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 2250.0,
+   "capture_age_h": 2250.3,
    "stale": true,
    "last_void": {
     "drift": -0.172,
@@ -5023,9 +3955,9 @@
    "symbol": "RSKHY",
    "pair": "RSKHYUSDT",
    "name": "SKHY",
-   "last": 121.16,
-   "bid": 121.28,
-   "ask": 121.39,
+   "last": 121.98,
+   "bid": 121.88,
+   "ask": 122.0,
    "spread_pct": null,
    "reference_close": 117.46,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5044,7 +3976,7 @@
    "band_max_buy": 129.206,
    "band_max_sell": 105.714,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -5059,9 +3991,9 @@
    "symbol": "RRKLB",
    "pair": "RRKLBUSDT",
    "name": "Rocket Lab",
-   "last": 57.28,
-   "bid": 57.25,
-   "ask": 57.29,
+   "last": 57.39,
+   "bid": 57.37,
+   "ask": 57.46,
    "spread_pct": null,
    "reference_close": 57.02,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5080,7 +4012,7 @@
    "band_max_buy": 62.722,
    "band_max_sell": 51.318,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -5095,9 +4027,9 @@
    "symbol": "RWDC",
    "pair": "RWDCUSDT",
    "name": "WDC",
-   "last": 321.46,
-   "bid": 320.41,
-   "ask": 321.43,
+   "last": 322.5,
+   "bid": 322.18,
+   "ask": 322.89,
    "spread_pct": null,
    "reference_close": 313.16,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5116,7 +4048,7 @@
    "band_max_buy": 344.476,
    "band_max_sell": 281.844,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -5132,8 +4064,8 @@
    "pair": "RTTWOUSDT",
    "name": "TTWO",
    "last": 208.75,
-   "bid": 208.26,
-   "ask": 208.98,
+   "bid": 208.5,
+   "ask": 208.91,
    "spread_pct": null,
    "reference_close": 207.68,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5152,7 +4084,7 @@
    "band_max_buy": 228.448,
    "band_max_sell": 186.912,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -5167,9 +4099,9 @@
    "symbol": "RQQQM",
    "pair": "RQQQMUSDT",
    "name": "QQQM",
-   "last": 260.4,
-   "bid": 260.39,
-   "ask": 260.48,
+   "last": 260.53,
+   "bid": 260.76,
+   "ask": 260.88,
    "spread_pct": null,
    "reference_close": 257.95,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5188,7 +4120,7 @@
    "band_max_buy": 283.745,
    "band_max_sell": 232.155,
    "class": "leveraged",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -5203,9 +4135,9 @@
    "symbol": "RMU",
    "pair": "RMUUSDT",
    "name": "Micron",
-   "last": 762.53,
-   "bid": 762.54,
-   "ask": 763.21,
+   "last": 766.94,
+   "bid": 766.6,
+   "ask": 767.34,
    "spread_pct": null,
    "reference_close": 743.26,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5224,7 +4156,7 @@
    "band_max_buy": 817.586,
    "band_max_sell": 668.934,
    "class": "large-cap",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -5239,9 +4171,9 @@
    "symbol": "RGOOGL",
    "pair": "RGOOGLUSDT",
    "name": "Alphabet",
-   "last": 263.93,
-   "bid": 263.92,
-   "ask": 264.0,
+   "last": 264.26,
+   "bid": 264.23,
+   "ask": 264.34,
    "spread_pct": null,
    "reference_close": 262.57,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5260,7 +4192,7 @@
    "band_max_buy": 288.827,
    "band_max_sell": 236.313,
    "class": "large-cap",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -5275,9 +4207,9 @@
    "symbol": "RTSM",
    "pair": "RTSMUSDT",
    "name": "TSM",
-   "last": 323.28,
-   "bid": 323.1,
-   "ask": 323.69,
+   "last": 323.95,
+   "bid": 323.36,
+   "ask": 323.96,
    "spread_pct": null,
    "reference_close": 317.41,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5296,7 +4228,7 @@
    "band_max_buy": 349.151,
    "band_max_sell": 285.669,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -5311,9 +4243,9 @@
    "symbol": "RSQQQ",
    "pair": "RSQQQUSDT",
    "name": "SQQQ",
-   "last": 49.24,
-   "bid": 49.21,
-   "ask": 49.24,
+   "last": 48.98,
+   "bid": 48.98,
+   "ask": 49.01,
    "spread_pct": null,
    "reference_close": 50.64,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5332,7 +4264,7 @@
    "band_max_buy": 55.704,
    "band_max_sell": 45.576,
    "class": "leveraged",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -5349,7 +4281,7 @@
    "name": "NOK",
    "last": 7.56,
    "bid": 7.55,
-   "ask": 7.57,
+   "ask": 7.58,
    "spread_pct": null,
    "reference_close": 7.45,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5368,7 +4300,7 @@
    "band_max_buy": 8.195,
    "band_max_sell": 6.705,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -5383,9 +4315,9 @@
    "symbol": "RDELL",
    "pair": "RDELLUSDT",
    "name": "DELL",
-   "last": 304.06,
-   "bid": 304.06,
-   "ask": 304.56,
+   "last": 304.7,
+   "bid": 304.56,
+   "ask": 305.73,
    "spread_pct": null,
    "reference_close": 298.3,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5404,7 +4336,7 @@
    "band_max_buy": 328.13,
    "band_max_sell": 268.47,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -5419,9 +4351,9 @@
    "symbol": "RQCOM",
    "pair": "RQCOMUSDT",
    "name": "QCOM",
-   "last": 148.05,
-   "bid": 147.75,
-   "ask": 148.16,
+   "last": 148.3,
+   "bid": 148.24,
+   "ask": 148.51,
    "spread_pct": null,
    "reference_close": 145.98,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5440,7 +4372,7 @@
    "band_max_buy": 160.578,
    "band_max_sell": 131.382,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -5455,9 +4387,9 @@
    "symbol": "RVRT",
    "pair": "RVRTUSDT",
    "name": "VRT",
-   "last": 171.8,
-   "bid": 169.0,
-   "ask": 172.22,
+   "last": 172.22,
+   "bid": 172.1,
+   "ask": 173.25,
    "spread_pct": null,
    "reference_close": 168.22,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5476,7 +4408,7 @@
    "band_max_buy": 185.042,
    "band_max_sell": 151.398,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -5491,9 +4423,9 @@
    "symbol": "RTQQQ",
    "pair": "RTQQQUSDT",
    "name": "TQQQ",
-   "last": 44.13,
-   "bid": 44.13,
-   "ask": 44.16,
+   "last": 44.32,
+   "bid": 44.32,
+   "ask": 44.35,
    "spread_pct": null,
    "reference_close": 42.94,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5512,7 +4444,7 @@
    "band_max_buy": 47.234,
    "band_max_sell": 38.646,
    "class": "leveraged",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -5549,7 +4481,7 @@
    "band_max_sell": 260.001,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 2250.0,
+   "capture_age_h": 2250.3,
    "stale": true
   },
   {
@@ -5578,7 +4510,7 @@
    "band_max_sell": 15.588,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 2250.0,
+   "capture_age_h": 2250.3,
    "stale": true
   },
   {
@@ -5607,7 +4539,7 @@
    "band_max_sell": 512.271,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 2250.0,
+   "capture_age_h": 2250.3,
    "stale": true
   },
   {
@@ -5636,7 +4568,7 @@
    "band_max_sell": 72.783,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 2250.0,
+   "capture_age_h": 2250.3,
    "stale": true
   },
   {
@@ -5665,7 +4597,7 @@
    "band_max_sell": 90.468,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 2250.0,
+   "capture_age_h": 2250.3,
    "stale": true
   },
   {
@@ -5694,7 +4626,7 @@
    "band_max_sell": 199.089,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 2250.0,
+   "capture_age_h": 2250.3,
    "stale": true
   },
   {
@@ -5723,7 +4655,7 @@
    "band_max_sell": 133.479,
    "class": "other",
    "captured": "2026-09-13 06:45 ET",
-   "capture_age_h": 2250.0,
+   "capture_age_h": 2250.3,
    "stale": true
   },
   {
@@ -5751,7 +4683,7 @@
    "band_max_buy": 310.123,
    "band_max_sell": 253.737,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false
   },
@@ -5759,9 +4691,9 @@
    "symbol": "RARM",
    "pair": "RARMUSDT",
    "name": "ARM",
-   "last": 160.99,
-   "bid": 160.71,
-   "ask": 161.1,
+   "last": 161.6,
+   "bid": 161.4,
+   "ask": 161.95,
    "spread_pct": null,
    "reference_close": 156.44,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5780,7 +4712,7 @@
    "band_max_buy": 172.084,
    "band_max_sell": 140.796,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false,
    "last_void": {
@@ -5816,7 +4748,7 @@
    "band_max_buy": 441.969,
    "band_max_sell": 361.611,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false
   },
@@ -5824,9 +4756,9 @@
    "symbol": "RSMH",
    "pair": "RSMHUSDT",
    "name": "SMH",
-   "last": 416.98,
-   "bid": 416.79,
-   "ask": 417.45,
+   "last": 418.68,
+   "bid": 418.26,
+   "ask": 418.75,
    "spread_pct": null,
    "reference_close": 409.58,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5845,7 +4777,7 @@
    "band_max_buy": 450.538,
    "band_max_sell": 368.622,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false
   },
@@ -5855,7 +4787,7 @@
    "name": "CSCO",
    "last": 119.6,
    "bid": 117.0,
-   "ask": 120.4,
+   "ask": 119.9,
    "spread_pct": null,
    "reference_close": 118.44,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5874,7 +4806,7 @@
    "band_max_buy": 130.284,
    "band_max_sell": 106.596,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false
   },
@@ -5903,7 +4835,7 @@
    "band_max_buy": 647.042,
    "band_max_sell": 529.398,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false
   },
@@ -5911,8 +4843,8 @@
    "symbol": "RCRWD",
    "pair": "RCRWDUSDT",
    "name": "CRWD",
-   "last": 234.8,
-   "bid": 235.17,
+   "last": 234.87,
+   "bid": 233.71,
    "ask": 235.99,
    "spread_pct": null,
    "reference_close": 231.75,
@@ -5932,7 +4864,7 @@
    "band_max_buy": 254.925,
    "band_max_sell": 208.575,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false
   },
@@ -5940,9 +4872,9 @@
    "symbol": "RAPLD",
    "pair": "RAPLDUSDT",
    "name": "APLD",
-   "last": 10.6,
-   "bid": 10.57,
-   "ask": 10.61,
+   "last": 10.64,
+   "bid": 10.62,
+   "ask": 10.65,
    "spread_pct": null,
    "reference_close": 10.37,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5961,7 +4893,7 @@
    "band_max_buy": 11.407,
    "band_max_sell": 9.333,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false
   },
@@ -5969,9 +4901,9 @@
    "symbol": "RBB",
    "pair": "RBBUSDT",
    "name": "BB",
-   "last": 11.32,
-   "bid": 11.27,
-   "ask": 11.32,
+   "last": 11.34,
+   "bid": 11.16,
+   "ask": 11.34,
    "spread_pct": null,
    "reference_close": 11.16,
    "reference_close_at": "2026-12-15 15:00 ET",
@@ -5990,7 +4922,7 @@
    "band_max_buy": 12.276,
    "band_max_sell": 10.044,
    "class": "other",
-   "captured": "2026-12-15 23:45 ET",
+   "captured": "2026-12-16 00:00 ET",
    "capture_age_h": 0.0,
    "stale": false
   }
