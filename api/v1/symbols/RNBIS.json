@@ -2,7 +2,7 @@
  "symbol": "RNBIS",
  "pair": "RNBISUSDT",
  "name": "NBIS",
- "last": 106.72,
+ "last": 106.77,
  "bid": 106.72,
  "ask": 106.79,
  "spread_pct": null,
@@ -11,8 +11,8 @@
  "fair_value": 106.17,
  "score_applies": true,
  "score_suppressed_reason": null,
- "dislocation_pct": 0.518,
- "noise_score": 29,
+ "dislocation_pct": 0.565,
+ "noise_score": 31,
  "tier": "LOW",
  "sigma_daily_pct": 7.562,
  "z": 0.07,
@@ -23,7 +23,7 @@
  "band_max_buy": 116.787,
  "band_max_sell": 95.553,
  "class": "other",
- "captured": "2026-12-18 20:01 ET",
+ "captured": "2026-12-18 20:15 ET",
  "capture_age_h": 0.0,
  "stale": false
 }
