@@ -2,7 +2,7 @@
  "symbol": "RPLTR",
  "pair": "RPLTRUSDT",
  "name": "Palantir",
- "last": 204.51,
+ "last": 204.55,
  "bid": 204.53,
  "ask": 204.55,
  "spread_pct": null,
@@ -11,8 +11,8 @@
  "fair_value": 204.26,
  "score_applies": true,
  "score_suppressed_reason": null,
- "dislocation_pct": 0.122,
- "noise_score": 21,
+ "dislocation_pct": 0.142,
+ "noise_score": 26,
  "tier": "LOW",
  "sigma_daily_pct": 4.298,
  "z": 0.03,
@@ -23,7 +23,7 @@
  "band_max_buy": 224.686,
  "band_max_sell": 183.834,
  "class": "large-cap",
- "captured": "2026-12-20 14:46 ET",
+ "captured": "2026-12-20 15:01 ET",
  "capture_age_h": 0.0,
  "stale": false
 }
