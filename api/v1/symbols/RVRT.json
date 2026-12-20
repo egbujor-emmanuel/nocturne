@@ -2,8 +2,8 @@
  "symbol": "RVRT",
  "pair": "RVRTUSDT",
  "name": "VRT",
- "last": 192.09,
- "bid": 192.1,
+ "last": 192.1,
+ "bid": 192.05,
  "ask": 192.18,
  "spread_pct": null,
  "reference_close": 191.81,
@@ -11,7 +11,7 @@
  "fair_value": 191.81,
  "score_applies": true,
  "score_suppressed_reason": null,
- "dislocation_pct": 0.146,
+ "dislocation_pct": 0.151,
  "noise_score": 17,
  "tier": "LOW",
  "sigma_daily_pct": 4.325,
@@ -23,7 +23,7 @@
  "band_max_buy": 210.991,
  "band_max_sell": 172.629,
  "class": "other",
- "captured": "2026-12-20 16:03 ET",
+ "captured": "2026-12-20 16:31 ET",
  "capture_age_h": 0.0,
  "stale": false
 }
