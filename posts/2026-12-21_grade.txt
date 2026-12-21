@@ -1,0 +1,16 @@
+NOCTURNE - how last weekend's predictions actually scored.
+
+Graded 75 tokenized US stocks against the real 2026-12-21 10:00 ET prices.
+
+CLAIM 1 (level): LOST
+  our error 5.288% vs baseline 5.018%
+
+CLAIM 2 (ranking): LOST
+  top third moved 1.932% vs bottom third 5.966%
+
+Running record: 5/16 and 2/16
+
+Predictions were hashed and committed before the open. Nothing edited after.
+https://egbujor-emmanuel.github.io/nocturne/
+
+#BitgetHackathon @Bitget_AI
