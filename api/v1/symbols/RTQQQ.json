@@ -2,8 +2,8 @@
  "symbol": "RTQQQ",
  "pair": "RTQQQUSDT",
  "name": "TQQQ",
- "last": 53.96,
- "bid": 53.93,
+ "last": 53.97,
+ "bid": 53.94,
  "ask": 53.97,
  "spread_pct": null,
  "reference_close": 53.96,
@@ -11,7 +11,7 @@
  "fair_value": 53.96,
  "score_applies": true,
  "score_suppressed_reason": null,
- "dislocation_pct": 0.0,
+ "dislocation_pct": 0.019,
  "noise_score": 0,
  "tier": "LOW",
  "sigma_daily_pct": 4.026,
@@ -23,7 +23,7 @@
  "band_max_buy": 59.356,
  "band_max_sell": 48.564,
  "class": "leveraged",
- "captured": "2026-12-26 06:01 ET",
+ "captured": "2026-12-26 06:16 ET",
  "capture_age_h": 0.0,
  "stale": false
 }
