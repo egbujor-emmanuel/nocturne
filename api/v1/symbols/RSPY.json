@@ -2,7 +2,7 @@
  "symbol": "RSPY",
  "pair": "RSPYUSDT",
  "name": "SPY",
- "last": 738.59,
+ "last": 738.57,
  "bid": 738.55,
  "ask": 738.57,
  "spread_pct": null,
@@ -11,8 +11,8 @@
  "fair_value": 737.96,
  "score_applies": true,
  "score_suppressed_reason": null,
- "dislocation_pct": 0.085,
- "noise_score": 41,
+ "dislocation_pct": 0.083,
+ "noise_score": 39,
  "tier": "LOW",
  "sigma_daily_pct": 0.849,
  "z": 0.1,
@@ -23,7 +23,7 @@
  "band_max_buy": 811.756,
  "band_max_sell": 664.164,
  "class": "other",
- "captured": "2026-12-26 01:01 ET",
+ "captured": "2026-12-26 01:16 ET",
  "capture_age_h": 0.0,
  "stale": false
 }
