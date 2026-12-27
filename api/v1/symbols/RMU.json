@@ -2,8 +2,8 @@
  "symbol": "RMU",
  "pair": "RMUUSDT",
  "name": "Micron",
- "last": 755.06,
- "bid": 755.12,
+ "last": 755.02,
+ "bid": 754.87,
  "ask": 755.14,
  "spread_pct": null,
  "reference_close": 755.17,
@@ -11,7 +11,7 @@
  "fair_value": 755.17,
  "score_applies": true,
  "score_suppressed_reason": null,
- "dislocation_pct": -0.015,
+ "dislocation_pct": -0.02,
  "noise_score": 3,
  "tier": "LOW",
  "sigma_daily_pct": 5.93,
@@ -23,7 +23,7 @@
  "band_max_buy": 830.687,
  "band_max_sell": 679.653,
  "class": "large-cap",
- "captured": "2026-12-26 23:31 ET",
+ "captured": "2026-12-26 23:46 ET",
  "capture_age_h": 0.0,
  "stale": false
 }
