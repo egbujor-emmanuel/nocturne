@@ -2,8 +2,8 @@
  "symbol": "RGLW",
  "pair": "RGLWUSDT",
  "name": "GLW",
- "last": 99.12,
- "bid": 99.12,
+ "last": 99.11,
+ "bid": 99.1,
  "ask": 99.16,
  "spread_pct": null,
  "reference_close": 102.44,
@@ -11,7 +11,7 @@
  "fair_value": 102.44,
  "score_applies": true,
  "score_suppressed_reason": null,
- "dislocation_pct": -3.241,
+ "dislocation_pct": -3.251,
  "noise_score": 100,
  "tier": "HIGH",
  "sigma_daily_pct": 5.297,
@@ -23,7 +23,7 @@
  "band_max_buy": 112.684,
  "band_max_sell": 92.196,
  "class": "other",
- "captured": "2027-01-02 03:15 ET",
+ "captured": "2027-01-02 03:31 ET",
  "capture_age_h": 0.0,
  "stale": false
 }
