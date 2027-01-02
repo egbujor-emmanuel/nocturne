@@ -8,9 +8,9 @@
  "spread_pct": null,
  "reference_close": 10.69,
  "reference_close_at": "2027-01-01 15:00 ET",
- "fair_value": null,
- "score_applies": false,
- "score_suppressed_reason": "US market is open (AH) - orders route to real liquidity, so movement away from the last close is genuine price discovery",
+ "fair_value": 10.69,
+ "score_applies": true,
+ "score_suppressed_reason": null,
  "dislocation_pct": null,
  "noise_score": null,
  "tier": null,
@@ -23,7 +23,7 @@
  "band_max_buy": 11.759,
  "band_max_sell": 9.621,
  "class": "other",
- "captured": "2027-01-01 19:31 ET",
- "capture_age_h": 0.2,
+ "captured": "2027-01-01 20:00 ET",
+ "capture_age_h": 0.0,
  "stale": false
 }
