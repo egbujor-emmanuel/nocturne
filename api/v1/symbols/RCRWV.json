@@ -2,8 +2,8 @@
  "symbol": "RCRWV",
  "pair": "RCRWVUSDT",
  "name": "CRWV",
- "last": 50.13,
- "bid": 50.12,
+ "last": 50.12,
+ "bid": 50.11,
  "ask": 50.15,
  "spread_pct": null,
  "reference_close": 51.01,
@@ -11,7 +11,7 @@
  "fair_value": 51.01,
  "score_applies": true,
  "score_suppressed_reason": null,
- "dislocation_pct": -1.725,
+ "dislocation_pct": -1.745,
  "noise_score": 93,
  "tier": "HIGH",
  "sigma_daily_pct": 6.19,
@@ -23,7 +23,7 @@
  "band_max_buy": 56.111,
  "band_max_sell": 45.909,
  "class": "other",
- "captured": "2027-01-01 22:31 ET",
+ "captured": "2027-01-01 22:45 ET",
  "capture_age_h": 0.0,
  "stale": false
 }
