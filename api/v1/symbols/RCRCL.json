@@ -2,8 +2,8 @@
  "symbol": "RCRCL",
  "pair": "RCRCLUSDT",
  "name": "Circle",
- "last": 42.09,
- "bid": 42.07,
+ "last": 42.1,
+ "bid": 42.08,
  "ask": 42.11,
  "spread_pct": null,
  "reference_close": 44.04,
@@ -11,7 +11,7 @@
  "fair_value": 44.04,
  "score_applies": true,
  "score_suppressed_reason": null,
- "dislocation_pct": -4.428,
+ "dislocation_pct": -4.405,
  "noise_score": 100,
  "tier": "HIGH",
  "sigma_daily_pct": 6.571,
@@ -23,7 +23,7 @@
  "band_max_buy": 48.444,
  "band_max_sell": 39.636,
  "class": "other",
- "captured": "2027-01-02 05:45 ET",
+ "captured": "2027-01-02 06:00 ET",
  "capture_age_h": 0.0,
  "stale": false
 }
