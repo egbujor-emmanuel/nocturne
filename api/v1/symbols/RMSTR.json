@@ -2,8 +2,8 @@
  "symbol": "RMSTR",
  "pair": "RMSTRUSDT",
  "name": "Strategy",
- "last": 60.52,
- "bid": 60.46,
+ "last": 60.5,
+ "bid": 60.47,
  "ask": 60.51,
  "spread_pct": null,
  "reference_close": 63.82,
@@ -11,7 +11,7 @@
  "fair_value": 63.82,
  "score_applies": true,
  "score_suppressed_reason": null,
- "dislocation_pct": -5.171,
+ "dislocation_pct": -5.202,
  "noise_score": 99,
  "tier": "HIGH",
  "sigma_daily_pct": 5.397,
@@ -23,7 +23,7 @@
  "band_max_buy": 70.202,
  "band_max_sell": 57.438,
  "class": "other",
- "captured": "2027-01-02 04:15 ET",
+ "captured": "2027-01-02 04:30 ET",
  "capture_age_h": 0.0,
  "stale": false
 }
